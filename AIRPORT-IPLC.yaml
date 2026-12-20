@@ -1,0 +1,572 @@
+# 机场专线订阅（7 家机场的真专线/家宽节点）· 52 落 34 活 · 曼曼 2026-12-21
+# 真测：独角鲸 207.180.247.189 · mihomo v1.19.35 · 真 DNS
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+proxies:
+- name: "[511ms] 🇺🇸 美国硅谷 · Hysteria2 极速专线"
+  type: "hysteria2"
+  server: "198.200.58.232"
+  port: 443
+  password: "9cdl_EsfSdYrCIAmncgwZGqabYwZdt28lnMxnZB1WwA"
+  up: "30 Mbps"
+  down: "80 Mbps"
+  sni: "zcl-vps"
+  skip-cert-verify: true
+  udp: true
+- name: "[580ms] 🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+  type: "vless"
+  server: "198.200.58.232"
+  port: 443
+  uuid: "dfb076d5-5720-4871-93bd-6f30bfc537a4"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  reality-opts:
+    public-key: "GpIVuLWd2PWlvQr7mQ0_dewBy8DXegC3HZ4FZkz5mio"
+    short-id: "b924cf81323782ce"
+  client-fingerprint: "chrome"
+- name: "[725ms] 黎明金刚-美国高速家宽-01 [3x]"
+  type: "hysteria2"
+  server: "192.220.45.40"
+  port: 443
+  password: "ng1.f8946bcc-2e52-4641-817b-0f86920b10d9.366d8d49-7966-4584-b3a0-93e127cb1141.1.CPltljHo-CAhL2V3UnaNO6s4wOT0hptbFUd-dDmw8t8"
+  sni: "192.220.45.40"
+  skip-cert-verify: false
+  alpn:
+    - "h3"
+- name: "[732ms] 黎明金刚-美国高速家宽-02 [3x]"
+  type: "hysteria2"
+  server: "192.220.34.176"
+  port: 443
+  password: "ng1.f8946bcc-2e52-4641-817b-0f86920b10d9.bbcb2369-d18a-4366-8de4-7156ddacdf11.1.JhHlZJl5fpjRVDcfiALzJpOByDaPPvngL1YMeoVurLE"
+  sni: "192.220.34.176"
+  skip-cert-verify: false
+  alpn:
+    - "h3"
+- name: "[738ms] 2核1G-A大阪直连"
+  type: "vless"
+  server: "129.225.213.128"
+  port: 443
+  uuid: "f5a85b5b-adee-48a7-8cd2-6008a366dcdb"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "FwJI4aeocVVsVZqzeIZvkhBHBfCuP8sUh_JIKgYPdSY"
+    short-id: "ed796dcf"
+- name: "[762ms] 🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+  type: "vless"
+  server: "zhaozhao.cc.cd"
+  port: 443
+  uuid: "9758b744-6868-448b-a122-e642b65de11d"
+  network: "tcp"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  reality-opts:
+    public-key: "tZQ9lRTIG14grAuyrztGONRJdKc0CImM2iuWNicu4X0"
+    short-id: "a5f8c080"
+  client-fingerprint: "chrome"
+- name: "[784ms] 🇯🇵 GCP · 东京直连"
+  type: "vless"
+  server: "35.221.88.191"
+  port: 443
+  uuid: "24b67e98-c6b6-42ca-8d41-f1dc46614599"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "pbXrUjjgNnhn6W1GJJyr34KkoQaDGPedh9eu71Gvthc"
+    short-id: "4e2039e0"
+- name: "[808ms] 4核24G-大阪直连"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "7a1a0616-3209-44dc-8d0f-efe122f0026e"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "[814ms] 4核24G-HY2日本家宽"
+  type: "hysteria2"
+  server: "129.225.244.243"
+  port: 443
+  password: "HxVoERqoRmVxts_He6aaDyX2"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[838ms] 4核24G-日本家宽"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "61e63b03-63e1-4661-92b2-af0a4cd1d0be"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "[882ms] 2核1G-A日本家宽"
+  type: "vless"
+  server: "129.225.213.128"
+  port: 443
+  uuid: "1c104b7e-d3ed-4720-a511-bc32cbc87f52"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "FwJI4aeocVVsVZqzeIZvkhBHBfCuP8sUh_JIKgYPdSY"
+    short-id: "ed796dcf"
+- name: "[889ms] 🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  type: "vless"
+  server: "43.200.183.200"
+  port: 22
+  uuid: "dd8eb530-6d40-4f28-8d4a-d6626f1f22ab"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "O4mj_THmMYCdytbCyLB4fx6OGAzxTAPvqLocJOrtnn0"
+    short-id: "e39f59f4"
+- name: "[905ms] 春川入口-4核24G直连"
+  type: "vless"
+  server: "168.110.113.42"
+  port: 443
+  uuid: "7a1a0616-3209-44dc-8d0f-efe122f0026e"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "[914ms] 春川入口-HY2直连"
+  type: "hysteria2"
+  server: "168.110.113.42"
+  port: 443
+  password: "zwiEa5qcM_SND9MCRgsQuuEA"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[969ms] 春川入口-HY2日本家宽"
+  type: "hysteria2"
+  server: "168.110.113.42"
+  port: 443
+  password: "HxVoERqoRmVxts_He6aaDyX2"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[982ms] 4核24G-CF日本家宽"
+  type: "vless"
+  server: "104.17.179.66"
+  port: 443
+  uuid: "284c74fd-8d9a-442b-a952-e72a800ecd38"
+  udp: true
+  tls: true
+  servername: "cf4.yuanxingwumudi.cv"
+  client-fingerprint: "chrome"
+  network: "ws"
+  ws-opts:
+    path: "/ws-cfed259203ad4558"
+    headers:
+      Host: "cf4.yuanxingwumudi.cv"
+- name: "[994ms] 悉尼-HY2直连"
+  type: "hysteria2"
+  server: "13.238.220.191"
+  port: 443
+  password: "zAtw3Be3nTbbv6kVxrFz3tiS"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[995ms] 4核24G-HY2直连"
+  type: "hysteria2"
+  server: "129.225.244.243"
+  port: 443
+  password: "zwiEa5qcM_SND9MCRgsQuuEA"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[1004ms] 🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  type: "vless"
+  server: "43.133.65.251"
+  port: 80
+  uuid: "dd8eb530-6d40-4f28-8d4a-d6626f1f22ab"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "O4mj_THmMYCdytbCyLB4fx6OGAzxTAPvqLocJOrtnn0"
+    short-id: "e39f59f4"
+- name: "[1041ms] 春川入口-4核24G日本家宽"
+  type: "vless"
+  server: "168.110.113.42"
+  port: 443
+  uuid: "61e63b03-63e1-4661-92b2-af0a4cd1d0be"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "[1101ms] 春川入口-韩国家宽"
+  type: "vless"
+  server: "168.110.113.42"
+  port: 443
+  uuid: "98b28761-5cb5-4f84-8ab9-1bcc11aca45a"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "[1109ms] 悉尼直连"
+  type: "vless"
+  server: "13.238.220.191"
+  port: 8443
+  uuid: "fe9df492-0e63-4b29-afcd-9665f5e9850e"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "m9Z78mRv2QUW919I6SxsnVm3Ovzx80ZRHib1UED8NRo"
+    short-id: "b2f52db5"
+- name: "[1122ms] 悉尼-HY2日本家宽"
+  type: "hysteria2"
+  server: "13.238.220.191"
+  port: 443
+  password: "h4D8UmuxGrnGhVf8JsH5XVm"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[1179ms] 2核1G-CF中转"
+  type: "vless"
+  server: "yuanxingwumudi.cv"
+  port: 443
+  uuid: "f5a85b5b-adee-48a7-8cd2-6008a366dcdb"
+  udp: true
+  tls: true
+  servername: "yuanxingwumudi.cv"
+  client-fingerprint: "chrome"
+  network: "ws"
+  ws-opts:
+    path: "/ws-a37d52152d13facf"
+    headers:
+      Host: "yuanxingwumudi.cv"
+- name: "[1338ms] 悉尼-HY2韩国家宽"
+  type: "hysteria2"
+  server: "13.238.220.191"
+  port: 443
+  password: "ZEn3JXZ05y71WuDtL6q4Dgh"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[1361ms] 悉尼-日本家宽"
+  type: "vless"
+  server: "13.238.220.191"
+  port: 8443
+  uuid: "d0ca5e47-e880-4532-b6ce-a1b01ceda11f"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "m9Z78mRv2QUW919I6SxsnVm3Ovzx80ZRHib1UED8NRo"
+    short-id: "b2f52db5"
+- name: "[1474ms] 悉尼-韩国家宽"
+  type: "vless"
+  server: "13.238.220.191"
+  port: 8443
+  uuid: "884532fb-34e0-4ae1-b5f3-43ec9e005a13"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "m9Z78mRv2QUW919I6SxsnVm3Ovzx80ZRHib1UED8NRo"
+    short-id: "b2f52db5"
+- name: "[1576ms] 4核24G-HY2美国家宽"
+  type: "hysteria2"
+  server: "129.225.244.243"
+  port: 443
+  password: "RR_N2J7F1hdfvfSb8LCxuYUz"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[1718ms] 4核24G-HY2菲律宾家宽"
+  type: "hysteria2"
+  server: "129.225.244.243"
+  port: 443
+  password: "DPkjqp3Df_egtxM0MpZnjZcsBj8PbeJz"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[1801ms] 4核24G-美国家宽"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "5d970f04-6d35-4369-9df9-756ba44bc8cd"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "[2956ms] 🇸🇬 UR · 新加坡家宽 StarHub"
+  type: "vless"
+  server: "43.133.65.251"
+  port: 80
+  uuid: "940407bc-b2b0-42ff-8e99-15214d7bc1a8"
+  network: "tcp"
+  tls: true
+  udp: false
+  flow: "xtls-rprx-vision"
+  servername: "www.cloudflare.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "O4mj_THmMYCdytbCyLB4fx6OGAzxTAPvqLocJOrtnn0"
+    short-id: "e39f59f4"
+- name: "[3682ms] 4核24G-菲律宾家宽"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "51084d9e-8641-412c-abb3-99c9c15ed030"
+  udp: false
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "[4320ms] 4核24G-HY2印度家宽"
+  type: "hysteria2"
+  server: "129.225.244.243"
+  port: 443
+  password: "CtrmQrq48rMy9bPoO-kg9uDac1KHHZHz"
+  sni: "www.bing.com"
+  skip-cert-verify: true
+  alpn:
+    - "h3"
+- name: "[4400ms] 4核24G-印度家宽"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "e6aa9ab4-ad3a-441a-978f-0a3dc7bf2ab9"
+  udp: false
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+proxy-groups:
+- name: "🚀 节点选择"
+  type: select
+  proxies:
+  - "♻️ 自动选择"
+  - "DIRECT"
+  - "[511ms] 🇺🇸 美国硅谷 · Hysteria2 极速专线"
+  - "[580ms] 🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+  - "[725ms] 黎明金刚-美国高速家宽-01 [3x]"
+  - "[732ms] 黎明金刚-美国高速家宽-02 [3x]"
+  - "[738ms] 2核1G-A大阪直连"
+  - "[762ms] 🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+  - "[784ms] 🇯🇵 GCP · 东京直连"
+  - "[808ms] 4核24G-大阪直连"
+  - "[814ms] 4核24G-HY2日本家宽"
+  - "[838ms] 4核24G-日本家宽"
+  - "[882ms] 2核1G-A日本家宽"
+  - "[889ms] 🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  - "[905ms] 春川入口-4核24G直连"
+  - "[914ms] 春川入口-HY2直连"
+  - "[969ms] 春川入口-HY2日本家宽"
+  - "[982ms] 4核24G-CF日本家宽"
+  - "[994ms] 悉尼-HY2直连"
+  - "[995ms] 4核24G-HY2直连"
+  - "[1004ms] 🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  - "[1041ms] 春川入口-4核24G日本家宽"
+  - "[1101ms] 春川入口-韩国家宽"
+  - "[1109ms] 悉尼直连"
+  - "[1122ms] 悉尼-HY2日本家宽"
+  - "[1179ms] 2核1G-CF中转"
+  - "[1338ms] 悉尼-HY2韩国家宽"
+  - "[1361ms] 悉尼-日本家宽"
+  - "[1474ms] 悉尼-韩国家宽"
+  - "[1576ms] 4核24G-HY2美国家宽"
+  - "[1718ms] 4核24G-HY2菲律宾家宽"
+  - "[1801ms] 4核24G-美国家宽"
+  - "[2956ms] 🇸🇬 UR · 新加坡家宽 StarHub"
+  - "[3682ms] 4核24G-菲律宾家宽"
+  - "[4320ms] 4核24G-HY2印度家宽"
+  - "[4400ms] 4核24G-印度家宽"
+
+- name: "♻️ 自动选择"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "[511ms] 🇺🇸 美国硅谷 · Hysteria2 极速专线"
+  - "[580ms] 🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+  - "[725ms] 黎明金刚-美国高速家宽-01 [3x]"
+  - "[732ms] 黎明金刚-美国高速家宽-02 [3x]"
+  - "[738ms] 2核1G-A大阪直连"
+  - "[762ms] 🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+  - "[784ms] 🇯🇵 GCP · 东京直连"
+  - "[808ms] 4核24G-大阪直连"
+  - "[814ms] 4核24G-HY2日本家宽"
+  - "[838ms] 4核24G-日本家宽"
+  - "[882ms] 2核1G-A日本家宽"
+  - "[889ms] 🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  - "[905ms] 春川入口-4核24G直连"
+  - "[914ms] 春川入口-HY2直连"
+  - "[969ms] 春川入口-HY2日本家宽"
+  - "[982ms] 4核24G-CF日本家宽"
+  - "[994ms] 悉尼-HY2直连"
+  - "[995ms] 4核24G-HY2直连"
+  - "[1004ms] 🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  - "[1041ms] 春川入口-4核24G日本家宽"
+  - "[1101ms] 春川入口-韩国家宽"
+  - "[1109ms] 悉尼直连"
+  - "[1122ms] 悉尼-HY2日本家宽"
+  - "[1179ms] 2核1G-CF中转"
+  - "[1338ms] 悉尼-HY2韩国家宽"
+  - "[1361ms] 悉尼-日本家宽"
+  - "[1474ms] 悉尼-韩国家宽"
+  - "[1576ms] 4核24G-HY2美国家宽"
+  - "[1718ms] 4核24G-HY2菲律宾家宽"
+  - "[1801ms] 4核24G-美国家宽"
+  - "[2956ms] 🇸🇬 UR · 新加坡家宽 StarHub"
+  - "[3682ms] 4核24G-菲律宾家宽"
+  - "[4320ms] 4核24G-HY2印度家宽"
+  - "[4400ms] 4核24G-印度家宽"
+
+- name: "🛫 硅谷 Nexus · Reality/HY2 专线"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "[511ms] 🇺🇸 美国硅谷 · Hysteria2 极速专线"
+  - "[580ms] 🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+
+- name: "🛫 Korea StillFit · AWS 专线"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "[784ms] 🇯🇵 GCP · 东京直连"
+  - "[889ms] 🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  - "[1004ms] 🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  - "[2956ms] 🇸🇬 UR · 新加坡家宽 StarHub"
+
+- name: "🛫 极客云 · 东京专线"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "[762ms] 🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+
+- name: "🛫 源星雾 · 专线/家宽池"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "[725ms] 黎明金刚-美国高速家宽-01 [3x]"
+  - "[732ms] 黎明金刚-美国高速家宽-02 [3x]"
+  - "[738ms] 2核1G-A大阪直连"
+  - "[808ms] 4核24G-大阪直连"
+  - "[814ms] 4核24G-HY2日本家宽"
+  - "[838ms] 4核24G-日本家宽"
+  - "[882ms] 2核1G-A日本家宽"
+  - "[905ms] 春川入口-4核24G直连"
+  - "[914ms] 春川入口-HY2直连"
+  - "[969ms] 春川入口-HY2日本家宽"
+  - "[982ms] 4核24G-CF日本家宽"
+  - "[994ms] 悉尼-HY2直连"
+  - "[995ms] 4核24G-HY2直连"
+  - "[1041ms] 春川入口-4核24G日本家宽"
+  - "[1101ms] 春川入口-韩国家宽"
+  - "[1109ms] 悉尼直连"
+  - "[1122ms] 悉尼-HY2日本家宽"
+  - "[1179ms] 2核1G-CF中转"
+  - "[1338ms] 悉尼-HY2韩国家宽"
+  - "[1361ms] 悉尼-日本家宽"
+  - "[1474ms] 悉尼-韩国家宽"
+  - "[1576ms] 4核24G-HY2美国家宽"
+  - "[1718ms] 4核24G-HY2菲律宾家宽"
+  - "[1801ms] 4核24G-美国家宽"
+  - "[3682ms] 4核24G-菲律宾家宽"
+  - "[4320ms] 4核24G-HY2印度家宽"
+  - "[4400ms] 4核24G-印度家宽"
+
+rules:
+  - DOMAIN-SUFFIX,cn,DIRECT
+  - MATCH,🚀 节点选择
