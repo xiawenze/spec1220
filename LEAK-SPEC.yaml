@@ -1,0 +1,30 @@
+proxies:
+- name: '[471ms] HG4-专线-高速-客服'
+  type: ss
+  server: hg4.180222.xyz
+  port: 3391
+  cipher: aes-256-gcm
+  password: ad0a7ae6-6c79-4fa9-a78b-bc7e50a803d0
+  udp: true
+- name: '[526ms] XG5-香港-专线-客服'
+  type: ss
+  server: xg5.180222.xyz
+  port: 11029
+  cipher: aes-256-gcm
+  password: ad0a7ae6-6c79-4fa9-a78b-bc7e50a803d0
+  udp: true
+proxy-groups:
+- name: 专线
+  type: select
+  proxies:
+  - '[471ms] HG4-专线-高速-客服'
+  - '[526ms] XG5-香港-专线-客服'
+- name: 自动
+  type: url-test
+  proxies:
+  - '[471ms] HG4-专线-高速-客服'
+  - '[526ms] XG5-香港-专线-客服'
+  url: http://www.gstatic.com/generate_204
+  interval: 600
+rules:
+- MATCH,自动
