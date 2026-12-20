@@ -1,0 +1,5 @@
+http://129.146.47.212/api/v1/client/subscribe?token=3cbf169391678dc2fc41582a545baa16&flag=clash	35	26	1024.0GB
+https://nanzhao.win/clash.yaml	8	5	-
+http://43.163.217.175:81/api/v1/client/subscribe?token=fb60c042796271e7437bde3a82c3f513&flag=clash	20	2	99999.0GB
+https://mysub.cc/subscribe/36482/BUY8XBlo8G/all/	143	1	2320.5GB
+http://link123.52pokemon66.cc/api/v1/client/subscribe?token=72c7888d2c68cc9f74f2e1bb72f88869	26	1	-0.9GB
