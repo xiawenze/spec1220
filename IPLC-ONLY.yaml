@@ -1,0 +1,3656 @@
+# 全专线订阅（IPLC/IEPL 专线节点合集） · 曼曼 2026-12-21
+# 源：nanzhao.win / 198.200.58.232 / korea-sub.still-fit.top / 218.244.155.18
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  nameserver:
+    - 119.29.29.29
+    - 223.5.5.5
+proxies:
+- name: "XG5-香港-专线-客服 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "9d32052d-c188-4bff-ad26-1d2206cc522b"
+  udp: true
+- name: "XG5-香港-专线-客服 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "77da67a3-e851-422c-b25f-8878a302e25e"
+  udp: true
+- name: "XG5-香港-专线-客服 #4"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "1558e420-dbf0-4fd7-9089-47b42ccb2b34"
+  udp: true
+- name: "HG4-专线-高速-客服"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "275d8433-d566-46ef-aa30-add95b779bd4"
+  udp: true
+- name: "HG4-专线-高速-客服 #2"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "252a2de9-c63f-4c75-85df-b15aabfbf291"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "da9b4e30-e38e-4e97-aef1-53a4729ffb92"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "06bba4c5-8c87-42e9-9848-45f24645e62f"
+  udp: true
+- name: "HG4-专线-高速-客服 #3"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "3e1ab2ce-bf93-46c0-8aa2-7da7e92203f3"
+  udp: true
+- name: "HG4-专线-高速-客服 #4"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "aa4564b4-da31-4e34-9626-df976be2bf7c"
+  udp: true
+- name: "HG4-专线-高速-客服 #5"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "b0aece3b-7835-41b1-a35b-f12628043485"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "afb3ebbc-b7e6-4d0c-bfa6-9d5059b5e904"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "480ae1f9-c733-489d-b7ce-1785e7c02a57"
+  udp: true
+- name: "HG4-专线-高速-客服 #6"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "b9c062ac-6fd8-488d-8e0b-ed440c7e64d6"
+  udp: true
+- name: "XG5-香港-专线-客服"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "62f4b579-60de-4570-ad71-46567dd3a905"
+  udp: true
+- name: "HG4-专线-高速-客服 #7"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "9fc7831c-a4c7-447e-8a0a-c7247756fefa"
+  udp: true
+- name: "HG4-专线-高速-客服 #8"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "21de6583-9a28-4298-b958-668343187fe0"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #2"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "76dd6f9d-923d-4f5d-b1a2-b1e8f2b82cc2"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "329d1784-a7f1-46d1-a662-11d9d6fb933d"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #4"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "9fc7831c-a4c7-447e-8a0a-c7247756fefa"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #5"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "d4ac2452-8e4d-4871-91d5-251c342789ba"
+  udp: true
+- name: "HG4-专线-高速-客服 #9"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "80f3a603-2fd9-4745-a0df-04070f371605"
+  udp: true
+- name: "HG4-专线-高速-客服 #10"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "b415d46f-a79d-4554-99d0-7472515dc30e"
+  udp: true
+- name: "HG4-专线-高速-客服 #11"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "1ebaf0b5-a440-490e-9e4e-0a53f293e2f7"
+  udp: true
+- name: "XG5-香港-专线-客服 #5"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "cb70f259-be3d-4802-9c72-6b2a3b41c3a6"
+  udp: true
+- name: "HG4-专线-高速-客服 #12"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "256a46e4-cc4f-4100-8a1b-4a26eb9ef625"
+  udp: true
+- name: "XG5-香港-专线-客服 #6"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "bd9a1399-8a2b-4100-8758-5d92753e2c75"
+  udp: true
+- name: "HG4-专线-高速-客服 #5 #2"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "de7dc51d-22eb-40da-80ae-01c975454f64"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #2"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "1b3457bf-ff90-4883-a5bf-ccd1b3b183b5"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #2"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "50990cc2-5b66-4c53-84d4-e023845c9039"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #6"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "5aaf2cdc-67d6-44f1-8142-1fc018a561f0"
+  udp: true
+- name: "XG5-香港-专线-客服 #7"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "2f73f5dd-9bed-47e5-addd-6fc676e125ed"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #3"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "5fa41dd1-4541-4566-ac64-e3be85c07408"
+  udp: true
+- name: "XG5-香港-专线-客服 #8"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "86373c0e-1b12-42af-8712-532a22083ca2"
+  udp: true
+- name: "XG5-香港-专线-客服 #5 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "5fa41dd1-4541-4566-ac64-e3be85c07408"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #3"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "4589fa3a-8373-4cc8-a4c0-baea66d460a9"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #4"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "6590ccdc-cbae-4416-be4b-fc6a4d1d0a17"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #7"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "e04fd27d-b688-49a5-a7b0-db3d7a70de69"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #4"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "a641b0db-4750-44ae-9217-36055afe9075"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "650a7d2c-b7af-43a8-85be-78190c549eca"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #8"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "2946f943-69e1-4873-9046-f7032c40b846"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #4"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "0c9ae286-60e4-43c2-ad2f-0e0253eda654"
+  udp: true
+- name: "XG5-香港-专线-客服 #5 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "c91728d3-eea2-4849-a59c-91f5edab002f"
+  udp: true
+- name: "HG4-专线-高速-客服 #13"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "305d4d76-6825-42ca-93b9-e0436def19fd"
+  udp: true
+- name: "XG5-香港-专线-客服 #9"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "f1949590-6903-413a-8b33-df1d6db03d56"
+  udp: true
+- name: "XG5-香港-专线-客服 #10"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "6510dac4-322c-4e21-bc8c-50b3b0ad99e9"
+  udp: true
+- name: "HG4-专线-高速-客服 #14"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "d16f7c40-f6e2-41ec-bab8-19cfaa906076"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #9"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "45da1b88-bf5a-4f08-b6b5-002508cec3e6"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #5"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "c663056c-8d65-47be-9252-4bd2648384f5"
+  udp: true
+- name: "HG4-专线-高速-客服 #15"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "a732a629-b5b1-41ef-963b-b9fd989c4941"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #5"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "e04fd27d-b688-49a5-a7b0-db3d7a70de69"
+  udp: true
+- name: "XG5-香港-专线-客服 #11"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "69b5da67-9640-48db-8667-23b4213c8398"
+  udp: true
+- name: "HG4-专线-高速-客服 #5 #3"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "ad0a7ae6-6c79-4fa9-a78b-bc7e50a803d0"
+  udp: true
+- name: "HG4-专线-高速-客服 #16"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "648ceb1a-869f-4237-a0d5-1a1c1a0322d6"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #6"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "12ab4177-dc2d-4ecc-8fd7-00212d23483a"
+  udp: true
+- name: "XG5-香港-专线-客服 #8 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "1be4e509-e2e3-4656-bdc4-c7f52bdc3576"
+  udp: true
+- name: "XG5-香港-专线-客服 #12"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "488a999b-24c2-4162-9699-f2d24e50fd15"
+  udp: true
+- name: "XG5-香港-专线-客服 #13"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "b415d46f-a79d-4554-99d0-7472515dc30e"
+  udp: true
+- name: "HG4-专线-高速-客服 #17"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "fce50a5e-5c12-4f47-9d77-a8841133eba3"
+  udp: true
+- name: "XG5-香港-专线-客服 #14"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "48751af2-f810-4961-873a-a343bc6b8d00"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #4"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "6392e3cb-b702-4b06-82f4-25453265be85"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #7"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "255642b6-a887-4ce0-9f7d-e3d359eace40"
+  udp: true
+- name: "XG5-香港-专线-客服 #15"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "db55c52b-d110-4d05-9413-47fc0dcda878"
+  udp: true
+- name: "XG5-香港-专线-客服 #16"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "b0aece3b-7835-41b1-a35b-f12628043485"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #10"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "2c9a1ec1-7e06-49e5-87b2-b9ab8d513eac"
+  udp: true
+- name: "HG4-专线-高速-客服 #18"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "650a7d2c-b7af-43a8-85be-78190c549eca"
+  udp: true
+- name: "HG4-专线-高速-客服 #19"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "3943cce3-f610-4083-afb1-d2883a59d4b9"
+  udp: true
+- name: "XG5-香港-专线-客服 #17"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "9ec0cdbd-1a53-46bb-b8b5-776fa4b3d521"
+  udp: true
+- name: "HG4-专线-高速-客服 #20"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "c3b5a870-7165-45e8-a65d-fad74d5555f0"
+  udp: true
+- name: "XG5-香港-专线-客服 #6 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "b9c062ac-6fd8-488d-8e0b-ed440c7e64d6"
+  udp: true
+- name: "HG4-专线-高速-客服 #21"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "d4ac2452-8e4d-4871-91d5-251c342789ba"
+  udp: true
+- name: "XG5-香港-专线-客服 #18"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "0700585c-c981-41f3-a1da-0bdb149f000f"
+  udp: true
+- name: "HG4-专线-高速-客服 #22"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "7c3370ef-7302-4af5-a217-3c990bd2d556"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #11"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "772674c4-eb33-4022-8a29-e02ac2d96822"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #5"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "db3fd851-3e0f-4e61-af1b-216ec5550c12"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #3"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "a658e5aa-5cc7-400b-b4da-dc8a13f8e3e2"
+  udp: true
+- name: "HG4-专线-高速-客服 #23"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "a6c494aa-c0d6-4763-af99-25cb19ea3d89"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #8"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "370f355b-18b8-4105-91de-d55e6907a7b6"
+  udp: true
+- name: "HG4-专线-高速-客服 #24"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "6392e3cb-b702-4b06-82f4-25453265be85"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #5"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "480ae1f9-c733-489d-b7ce-1785e7c02a57"
+  udp: true
+- name: "HG4-专线-高速-客服 #25"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "02d7fb71-2ca6-408c-83e1-0638bf2e1089"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #6"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "5d52d9f2-3c80-4747-ac6f-399b9ff1f9e2"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #9"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "e23b3f4b-8b4b-4691-9b25-9364d0834e88"
+  udp: true
+- name: "XG5-香港-专线-客服 #19"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "0a006d37-8fbb-471d-8f29-45a453013bf6"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #7"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "ee951766-a93b-4a3e-9c1a-933a6cf8b1ad"
+  udp: true
+- name: "XG5-香港-专线-客服 #20"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "6d1a56c4-bf91-447d-b907-cef516654b2b"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #8"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "1f0fcb7f-f3ce-427b-a1b9-0fe798db4c04"
+  udp: true
+- name: "HG4-专线-高速-客服 #26"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "7450cca0-5899-45e7-912a-7f8b92807207"
+  udp: true
+- name: "HG4-专线-高速-客服 #27"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "62f4b579-60de-4570-ad71-46567dd3a905"
+  udp: true
+- name: "HG4-专线-高速-客服 #28"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "5aaf2cdc-67d6-44f1-8142-1fc018a561f0"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #6"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "2a0e146a-43c2-406d-97bd-4fad56ad7212"
+  udp: true
+- name: "XG5-香港-专线-客服 #21"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "252a2de9-c63f-4c75-85df-b15aabfbf291"
+  udp: true
+- name: "HG4-专线-高速-客服 #29"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "db157d5c-4471-4a11-9f06-9a9061633dab"
+  udp: true
+- name: "XG5-香港-专线-客服 #22"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "2a0e146a-43c2-406d-97bd-4fad56ad7212"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #9"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "21de6583-9a28-4298-b958-668343187fe0"
+  udp: true
+- name: "HG4-专线-高速-客服 #30"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "5d52d9f2-3c80-4747-ac6f-399b9ff1f9e2"
+  udp: true
+- name: "XG5-香港-专线-客服 #23"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "0bc4a9e8-a09e-45a5-a307-3a8e36bb5eb8"
+  udp: true
+- name: "XG5-香港-专线-客服 #5 #4"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "08adbbfc-5d43-4670-9eff-27042b13680a"
+  udp: true
+- name: "XG5-香港-专线-客服 #24"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "a9f52bed-44d2-4ccb-a114-f73324f0eddf"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #7"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "48751af2-f810-4961-873a-a343bc6b8d00"
+  udp: true
+- name: "HG4-专线-高速-客服 #31"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "5da16496-ab81-4d27-8a2a-4859154e6c0c"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #10"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "d70a9433-5654-4dfc-80ea-c24eececff98"
+  udp: true
+- name: "HG4-专线-高速-客服 #32"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "674cdad8-90a4-44bd-83fa-cee6d3d830c6"
+  udp: true
+- name: "HG4-专线-高速-客服 #33"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "329d1784-a7f1-46d1-a662-11d9d6fb933d"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #11"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "a641b0db-4750-44ae-9217-36055afe9075"
+  udp: true
+- name: "XG5-香港-专线-客服 #25"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "256a46e4-cc4f-4100-8a1b-4a26eb9ef625"
+  udp: true
+- name: "HG4-专线-高速-客服 #34"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "1558e420-dbf0-4fd7-9089-47b42ccb2b34"
+  udp: true
+- name: "HG4-专线-高速-客服 #35"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "a793ba26-710c-44cf-bc02-39a4a1206d05"
+  udp: true
+- name: "HG4-专线-高速-客服 #36"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "f69c3c2a-d5c5-4fb7-b131-0b3c0e068c3b"
+  udp: true
+- name: "XG5-香港-专线-客服 #26"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "bf3d1870-9851-47ac-b8c6-b55683902646"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #12"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "f5db4bd0-09d2-4af2-b0a8-cefff8afb14b"
+  udp: true
+- name: "XG5-香港-专线-客服 #27"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "a6c494aa-c0d6-4763-af99-25cb19ea3d89"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #13"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "a732a629-b5b1-41ef-963b-b9fd989c4941"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #10"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "1337eb03-d226-49eb-9b97-8d6d14e3b6ea"
+  udp: true
+- name: "HG4-专线-高速-客服 #37"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "cb70f259-be3d-4802-9c72-6b2a3b41c3a6"
+  udp: true
+- name: "HG4-专线-高速-客服 #38"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "abbc1422-e530-4218-a380-5f9745b147d8"
+  udp: true
+- name: "HG4-专线-高速-客服 #5 #4"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "06bba4c5-8c87-42e9-9848-45f24645e62f"
+  udp: true
+- name: "XG5-香港-专线-客服 #28"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "50542282-b772-459c-8e86-5133be6c099d"
+  udp: true
+- name: "XG5-香港-专线-客服 #29"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "a658e5aa-5cc7-400b-b4da-dc8a13f8e3e2"
+  udp: true
+- name: "XG5-香港-专线-客服 #30"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "02d7fb71-2ca6-408c-83e1-0638bf2e1089"
+  udp: true
+- name: "HG4-专线-高速-客服 #39"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "c386d42f-f85a-449e-8718-a82e2fffaa9c"
+  udp: true
+- name: "XG5-香港-专线-客服 #31"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "648ceb1a-869f-4237-a0d5-1a1c1a0322d6"
+  udp: true
+- name: "XG5-香港-专线-客服 #32"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "809e9f1b-a31f-462c-bcbe-9d67ef20442e"
+  udp: true
+- name: "HG4-专线-高速-客服 #40"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "6d1a56c4-bf91-447d-b907-cef516654b2b"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #14"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "80f3a603-2fd9-4745-a0df-04070f371605"
+  udp: true
+- name: "HG4-专线-高速-客服 #41"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "f5db4bd0-09d2-4af2-b0a8-cefff8afb14b"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #8"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "1d2b1013-020b-439f-a68a-3d1df74d8139"
+  udp: true
+- name: "HG4-专线-高速-客服 #42"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "38677b82-db10-4c6d-8298-079e11e0e906"
+  udp: true
+- name: "XG5-香港-专线-客服 #33"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "fbd42924-4762-410d-8029-c97de94b5888"
+  udp: true
+- name: "XG5-香港-专线-客服 #34"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "392c9de1-8e18-46e4-b87f-42b57abe94d6"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #12"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "e23b3f4b-8b4b-4691-9b25-9364d0834e88"
+  udp: true
+- name: "XG5-香港-专线-客服 #8 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "4ffbe0f9-265b-4d6b-8226-b19f49380515"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #11"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "f304bd0a-ee9f-426f-b58e-fb89e1cc4355"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #15"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "821d6b6b-d98c-4f2d-b89a-df0eac690650"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #4"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "d936d7be-b433-4338-8cac-c4cfea009fc3"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #12"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "3191ac7a-d6c8-46d6-80ce-5bd369efd23e"
+  udp: true
+- name: "XG5-香港-专线-客服 #35"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "0aac504a-e3b4-4001-a124-3ad76e22dd46"
+  udp: true
+- name: "HG4-专线-高速-客服 #43"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "c419817b-29f5-4448-aaa7-34bdf40df855"
+  udp: true
+- name: "HG4-专线-高速-客服 #5 #5"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "488a999b-24c2-4162-9699-f2d24e50fd15"
+  udp: true
+- name: "HG4-专线-高速-客服 #44"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "5b64982d-c716-4be7-a931-67abe583891a"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #6"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "075de395-1d33-44b7-99b1-6be7e1ef4f3f"
+  udp: true
+- name: "XG5-香港-专线-客服 #6 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "406cc27e-bbc2-4fe4-8d02-2a5f95c42d43"
+  udp: true
+- name: "XG5-香港-专线-客服 #36"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "7450cca0-5899-45e7-912a-7f8b92807207"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #16"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "60d1d216-cad3-40b6-9353-42e1e9c0928e"
+  udp: true
+- name: "HG4-专线-高速-客服 #5 #6"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "08adbbfc-5d43-4670-9eff-27042b13680a"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #7"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "ad0a7ae6-6c79-4fa9-a78b-bc7e50a803d0"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #5"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "1be4e509-e2e3-4656-bdc4-c7f52bdc3576"
+  udp: true
+- name: "HG4-专线-高速-客服 #45"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "350b2296-e63b-4076-931e-4a7f2a39699a"
+  udp: true
+- name: "XG5-香港-专线-客服 #37"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "12ab4177-dc2d-4ecc-8fd7-00212d23483a"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #17"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "50990cc2-5b66-4c53-84d4-e023845c9039"
+  udp: true
+- name: "XG5-香港-专线-客服 #38"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "a793ba26-710c-44cf-bc02-39a4a1206d05"
+  udp: true
+- name: "HG4-专线-高速-客服 #46"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "905de26a-0dc5-471f-ba4a-d5527c10189f"
+  udp: true
+- name: "HG4-专线-高速-客服 #47"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "50542282-b772-459c-8e86-5133be6c099d"
+  udp: true
+- name: "XG5-香港-专线-客服 #39"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "1ebaf0b5-a440-490e-9e4e-0a53f293e2f7"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #13"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "f69c3c2a-d5c5-4fb7-b131-0b3c0e068c3b"
+  udp: true
+- name: "XG5-香港-专线-客服 #6 #4"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "38677b82-db10-4c6d-8298-079e11e0e906"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #13"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "9e3bf03e-de07-44cc-8a4a-0eb533defbac"
+  udp: true
+- name: "XG5-香港-专线-客服 #40"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "350b2296-e63b-4076-931e-4a7f2a39699a"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #9"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "2058567c-64a1-4e68-b9a5-41ea4a7f5da8"
+  udp: true
+- name: "HG4-专线-高速-客服 #48"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "60d1d216-cad3-40b6-9353-42e1e9c0928e"
+  udp: true
+- name: "XG5-香港-专线-客服 #41"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "674cdad8-90a4-44bd-83fa-cee6d3d830c6"
+  udp: true
+- name: "HG4-专线-高速-客服 #49"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "afef6b6a-6718-485b-b93a-56012d06898b"
+  udp: true
+- name: "XG5-香港-专线-客服 #42"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "03f0ec43-9eee-4a4d-8508-fe45a2d1fddb"
+  udp: true
+- name: "HG4-专线-高速-客服 #50"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "a9f52bed-44d2-4ccb-a114-f73324f0eddf"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #18"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "4db2bc23-96a7-41c5-b331-5b1a6a3ea716"
+  udp: true
+- name: "HG4-专线-高速-客服 #51"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "eea435be-6380-4921-9fa3-90938e2279d3"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #14"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "c663056c-8d65-47be-9252-4bd2648384f5"
+  udp: true
+- name: "XG5-香港-专线-客服 #43"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "d16f7c40-f6e2-41ec-bab8-19cfaa906076"
+  udp: true
+- name: "HG4-专线-高速-客服 #52"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "03f0ec43-9eee-4a4d-8508-fe45a2d1fddb"
+  udp: true
+- name: "HG4-专线-高速-客服 #53"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "1f0fcb7f-f3ce-427b-a1b9-0fe798db4c04"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #15"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "db3fd851-3e0f-4e61-af1b-216ec5550c12"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #6"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "61ca5dd6-3cea-43fb-a01f-046febc33dc8"
+  udp: true
+- name: "XG5-香港-专线-客服 #44"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "3191ac7a-d6c8-46d6-80ce-5bd369efd23e"
+  udp: true
+- name: "XG5-香港-专线-客服 #45"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "e0e44b84-ba91-4bd9-b822-5555de80c197"
+  udp: true
+- name: "HG4-专线-高速-客服 #54"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "821d6b6b-d98c-4f2d-b89a-df0eac690650"
+  udp: true
+- name: "HG4-专线-高速-客服 #55"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "62bb2d20-1270-4aa6-af52-87b07aa4ff2f"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #14"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "83c984ec-4e48-4f04-9a5a-a87702738418"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #7"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "69b5da67-9640-48db-8667-23b4213c8398"
+  udp: true
+- name: "HG4-专线-高速-客服 #56"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "f1949590-6903-413a-8b33-df1d6db03d56"
+  udp: true
+- name: "HG4-专线-高速-客服 #57"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "a31dc5ba-8d91-4fc7-bc08-2d45a2698b0b"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #19"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "07dfb4f7-ab3b-4c51-8b43-4f00433dc56d"
+  udp: true
+- name: "XG5-香港-专线-客服 #46"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "4589fa3a-8373-4cc8-a4c0-baea66d460a9"
+  udp: true
+- name: "XG5-香港-专线-客服 #47"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "c386d42f-f85a-449e-8718-a82e2fffaa9c"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #20"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "5da16496-ab81-4d27-8a2a-4859154e6c0c"
+  udp: true
+- name: "HG4-专线-高速-客服 #58"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "0bc4a9e8-a09e-45a5-a307-3a8e36bb5eb8"
+  udp: true
+- name: "HG4-专线-高速-客服 #59"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "075de395-1d33-44b7-99b1-6be7e1ef4f3f"
+  udp: true
+- name: "XG5-香港-专线-客服 #48"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "fce50a5e-5c12-4f47-9d77-a8841133eba3"
+  udp: true
+- name: "HG4-专线-高速-客服 #60"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "83c984ec-4e48-4f04-9a5a-a87702738418"
+  udp: true
+- name: "XG5-香港-专线-客服 #7 #2"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "d936d7be-b433-4338-8cac-c4cfea009fc3"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #21"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "1d2b1013-020b-439f-a68a-3d1df74d8139"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #8"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "57c9e9fb-719d-498b-9628-f70d924e741c"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #16"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "6510dac4-322c-4e21-bc8c-50b3b0ad99e9"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #17"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "ba23b3ad-6ce7-40f6-a58c-7456b6186ce6"
+  udp: true
+- name: "XG5-香港-专线-客服 #49"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "64d84bdd-3637-4a0f-99ca-3cae73a586a4"
+  udp: true
+- name: "XG5-香港-专线-客服 #50"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "c419817b-29f5-4448-aaa7-34bdf40df855"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #18"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "9d32052d-c188-4bff-ad26-1d2206cc522b"
+  udp: true
+- name: "XG5-香港-专线-客服 #51"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "3943cce3-f610-4083-afb1-d2883a59d4b9"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #15"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "f304bd0a-ee9f-426f-b58e-fb89e1cc4355"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #22"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "5b64982d-c716-4be7-a931-67abe583891a"
+  udp: true
+- name: "XG5-香港-专线-客服 #52"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "c3b5a870-7165-45e8-a65d-fad74d5555f0"
+  udp: true
+- name: "XG5-香港-专线-客服 #53"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "abbc1422-e530-4218-a380-5f9745b147d8"
+  udp: true
+- name: "HG4-专线-高速-客服 #61"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "45da1b88-bf5a-4f08-b6b5-002508cec3e6"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #9"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "b2715511-a640-43f3-b29b-fc0a5ba22b9f"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #10"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "b2715511-a640-43f3-b29b-fc0a5ba22b9f"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #11"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "77da67a3-e851-422c-b25f-8878a302e25e"
+  udp: true
+- name: "HG4-专线-高速-客服 #62"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "bd9a1399-8a2b-4100-8758-5d92753e2c75"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #23"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "db157d5c-4471-4a11-9f06-9a9061633dab"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #19"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "d70a9433-5654-4dfc-80ea-c24eececff98"
+  udp: true
+- name: "HG4-专线-高速-客服 #63"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "4ffbe0f9-265b-4d6b-8226-b19f49380515"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #8"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "07dfb4f7-ab3b-4c51-8b43-4f00433dc56d"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #12"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "0700585c-c981-41f3-a1da-0bdb149f000f"
+  udp: true
+- name: "XG5-香港-专线-客服 #54"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "6590ccdc-cbae-4416-be4b-fc6a4d1d0a17"
+  udp: true
+- name: "XG5-香港-专线-客服 #55"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "255642b6-a887-4ce0-9f7d-e3d359eace40"
+  udp: true
+- name: "HG4-专线-高速-客服 #64"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "0a006d37-8fbb-471d-8f29-45a453013bf6"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #20"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "0c9ae286-60e4-43c2-ad2f-0e0253eda654"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #21"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "fbd42924-4762-410d-8029-c97de94b5888"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #22"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "2c9a1ec1-7e06-49e5-87b2-b9ab8d513eac"
+  udp: true
+- name: "XG5-香港-专线-客服 #56"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "a31dc5ba-8d91-4fc7-bc08-2d45a2698b0b"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #23"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "651923ff-eb49-49e1-9a6e-af7cb7447b1c"
+  udp: true
+- name: "XG5-香港-专线-客服 #7 #3"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "de7dc51d-22eb-40da-80ae-01c975454f64"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #24"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "bf3d1870-9851-47ac-b8c6-b55683902646"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #13"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "392c9de1-8e18-46e4-b87f-42b57abe94d6"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #25"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "da9b4e30-e38e-4e97-aef1-53a4729ffb92"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #14"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "5f9d95fd-1631-4669-b59f-f69f6bf100d6"
+  udp: true
+- name: "HG4-专线-高速-客服 #65"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "afb3ebbc-b7e6-4d0c-bfa6-9d5059b5e904"
+  udp: true
+- name: "HG4-专线-高速-客服 #66"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "c91728d3-eea2-4849-a59c-91f5edab002f"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #9"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "57c9e9fb-719d-498b-9628-f70d924e741c"
+  udp: true
+- name: "HG4-专线-高速-客服 #67"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "4db2bc23-96a7-41c5-b331-5b1a6a3ea716"
+  udp: true
+- name: "HG4-专线-高速-客服 #4 #10"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "e0e44b84-ba91-4bd9-b822-5555de80c197"
+  udp: true
+- name: "HG4-专线-高速-客服 #68"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "ee951766-a93b-4a3e-9c1a-933a6cf8b1ad"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #24"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "305d4d76-6825-42ca-93b9-e0436def19fd"
+  udp: true
+- name: "XG5-香港-专线-客服 #57"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "9e3bf03e-de07-44cc-8a4a-0eb533defbac"
+  udp: true
+- name: "HG4-专线-高速-客服 #69"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "406cc27e-bbc2-4fe4-8d02-2a5f95c42d43"
+  udp: true
+- name: "XG5-香港-专线-客服 #4 #10"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "61ca5dd6-3cea-43fb-a01f-046febc33dc8"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #26"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "0aac504a-e3b4-4001-a124-3ad76e22dd46"
+  udp: true
+- name: "XG5-香港-专线-客服 #58"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "905de26a-0dc5-471f-ba4a-d5527c10189f"
+  udp: true
+- name: "HG4-专线-高速-客服 #70"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "061c98a5-1898-4577-9e46-f62b6e518322"
+  udp: true
+- name: "HG4-专线-高速-客服 #3 #15"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "2946f943-69e1-4873-9046-f7032c40b846"
+  udp: true
+- name: "XG5-香港-专线-客服 #59"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "ba23b3ad-6ce7-40f6-a58c-7456b6186ce6"
+  udp: true
+- name: "XG5-香港-专线-客服 #60"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "1b3457bf-ff90-4883-a5bf-ccd1b3b183b5"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #16"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "eea435be-6380-4921-9fa3-90938e2279d3"
+  udp: true
+- name: "HG4-专线-高速-客服 #71"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "64d84bdd-3637-4a0f-99ca-3cae73a586a4"
+  udp: true
+- name: "HG4-专线-高速-客服 #72"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "809e9f1b-a31f-462c-bcbe-9d67ef20442e"
+  udp: true
+- name: "XG5-香港-专线-客服 #61"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "62bb2d20-1270-4aa6-af52-87b07aa4ff2f"
+  udp: true
+- name: "XG5-香港-专线-客服 #62"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "aa4564b4-da31-4e34-9626-df976be2bf7c"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #27"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "b21924d9-94b2-492f-8ab7-a379fde74b0e"
+  udp: true
+- name: "HG4-专线-高速-客服 #73"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "2f73f5dd-9bed-47e5-addd-6fc676e125ed"
+  udp: true
+- name: "HG4-专线-高速-客服 #74"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "9ec0cdbd-1a53-46bb-b8b5-776fa4b3d521"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #25"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "3e1ab2ce-bf93-46c0-8aa2-7da7e92203f3"
+  udp: true
+- name: "XG5-香港-专线-客服 #63"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "7c3370ef-7302-4af5-a217-3c990bd2d556"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #28"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "db55c52b-d110-4d05-9413-47fc0dcda878"
+  udp: true
+- name: "HG4-专线-高速-客服 #75"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "772674c4-eb33-4022-8a29-e02ac2d96822"
+  udp: true
+- name: "美国-犹他州-VIP专线-VL-002"
+  type: "vless"
+  server: "144.172.105.165"
+  port: 443
+  uuid: "a36c92a9-b628-4a16-abe3-12e4f3b194fd"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #17"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "651923ff-eb49-49e1-9a6e-af7cb7447b1c"
+  udp: true
+- name: "美国-犹他州-VIP专线-VL-001"
+  type: "vless"
+  server: "144.172.105.165"
+  port: 8443
+  uuid: "a36c92a9-b628-4a16-abe3-12e4f3b194fd"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+- name: "🇻🇳 专线 | 越南 V3"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 3341
+  server: "5a2caf00-tp4w00-tx0any-45uv.pmphkt.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇵🇭 专线 | 菲律宾 V3"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 3343
+  server: "5a2caf00-tp4w00-tx0any-45uv.pmphkt.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇺🇸US_专线01_260609 #2"
+  type: "vmess"
+  server: "bingcom.linkpc.net"
+  port: 1181
+  uuid: "1b635a26-d310-4321-853a-238747e62305"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm8800731"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm8800731"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇺🇸US_专线03_260609 #2"
+  type: "vmess"
+  server: "bingcom.linkpc.net"
+  port: 1813
+  uuid: "1b635a26-d310-4321-853a-238747e62305"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm1938841"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm1938841"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇺🇸US_专线02_260609 #2"
+  type: "vmess"
+  server: "bingcom.linkpc.net"
+  port: 1812
+  uuid: "1b635a26-d310-4321-853a-238747e62305"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm8890173"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm8890173"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇹🇭 专线 | 泰国 V3"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 3342
+  server: "5a2caf00-tp4w00-tx0any-45uv.pmphkt.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #26"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "5f9d95fd-1631-4669-b59f-f69f6bf100d6"
+  udp: true
+- name: "🇺🇸US_专线03_260609"
+  type: "vmess"
+  server: "bingcom.linkpc.net"
+  port: 1813
+  uuid: "3c1112fc-b54e-44b8-aae3-d73519b36156"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm1938841"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm1938841"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇲🇾 专线 | 马来西亚 V3"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 443
+  server: "0278fde8-tp4w00-tx0any-45uv.lndmy.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇺🇸US_美国加速专线 #2"
+  type: "vmess"
+  server: "hkline02.linkpc.net"
+  port: 8443
+  uuid: "1b635a26-d310-4321-853a-238747e62305"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm8800731"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm8800731"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇺🇸US_专线02_260609"
+  type: "vmess"
+  server: "bingcom.linkpc.net"
+  port: 1812
+  uuid: "3c1112fc-b54e-44b8-aae3-d73519b36156"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm8890173"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm8890173"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇰🇷 专线 | 韩国"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 443
+  server: "da083514-tp4w00-tx0any-45uv.vulkr.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇦🇺 专线｜澳大利亚"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 443
+  server: "2c0b0e5e-tp4w00-tx0any-45uv.lndsdy.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "XG5-香港-专线-客服 #64"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "275d8433-d566-46ef-aa30-add95b779bd4"
+  udp: true
+- name: "XG5-香港-专线-客服 #65"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "b21924d9-94b2-492f-8ab7-a379fde74b0e"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #27"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "2058567c-64a1-4e68-b9a5-41ea4a7f5da8"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #28"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "76dd6f9d-923d-4f5d-b1a2-b1e8f2b82cc2"
+  udp: true
+- name: "XG5-香港-专线-客服 #66"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "afef6b6a-6718-485b-b93a-56012d06898b"
+  udp: true
+- name: "XG5-香港-专线-客服 #67"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "061c98a5-1898-4577-9e46-f62b6e518322"
+  udp: true
+- name: "XG5-香港-专线-客服 #2 #29"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "370f355b-18b8-4105-91de-d55e6907a7b6"
+  udp: true
+- name: "HG4-专线-高速-客服 #2 #29"
+  type: "ss"
+  server: "hg4.180222.xyz"
+  port: 3391
+  cipher: "aes-256-gcm"
+  password: "86373c0e-1b12-42af-8712-532a22083ca2"
+  udp: true
+- name: "XG5-香港-专线-客服 #3 #18"
+  type: "ss"
+  server: "xg5.180222.xyz"
+  port: 11029
+  cipher: "aes-256-gcm"
+  password: "1337eb03-d226-49eb-9b97-8d6d14e3b6ea"
+  udp: true
+- name: "🇮🇱 专线 | 以色列"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 8204
+  server: "71f7067e-tp4w00-tx0any-45uv.hzmax.wkuaishou.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇮🇳 专线 | 印度"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 8205
+  server: "71f7067e-tp4w00-tx0any-45uv.hzmax.wkuaishou.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇺🇸US_专线01_260609"
+  type: "vmess"
+  server: "bingcom.linkpc.net"
+  port: 1181
+  uuid: "3c1112fc-b54e-44b8-aae3-d73519b36156"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm8800731"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm8800731"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇺🇸US_美国加速专线"
+  type: "vmess"
+  server: "hkline02.linkpc.net"
+  port: 8443
+  uuid: "3c1112fc-b54e-44b8-aae3-d73519b36156"
+  alterId: 0
+  cipher: "auto"
+  udp: true
+  tls: true
+  servername: "bingcom.linkpc.net"
+  network: "ws"
+  ws-opts:
+    path: "/vm8800731"
+    headers:
+      Host: "www.bing.com"
+  ws-path: "/vm8800731"
+  ws-headers:
+    Host: "www.bing.com"
+- name: "🇧🇷 专线 | 巴西"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 3356
+  server: "5a2caf00-tp4w00-tx0any-45uv.pmphkt.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇳🇱 专线 | 荷兰"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 3355
+  server: "5a2caf00-tp4w00-tx0any-45uv.pmphkt.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇪🇸 专线 | 西班牙"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 8202
+  server: "71f7067e-tp4w00-tx0any-45uv.hzmax.wkuaishou.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇷🇺 专线 | 俄罗斯"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 3363
+  server: "5a2caf00-tp4w00-tx0any-45uv.pmphkt.euhuawei.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇵🇱 专线 | 波兰"
+  type: "http"
+  password: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  port: 8203
+  server: "71f7067e-tp4w00-tx0any-45uv.hzmax.wkuaishou.com"
+  tls: true
+  username: "6fda36b4-7cc0-11f0-8033-f23c9313b177"
+  udp: true
+- name: "🇭🇰香港-ByteVirt直连"
+  type: "vless"
+  server: "199.48.247.93"
+  port: 443
+  uuid: "7cdf289d-6b03-42a4-87ce-8d3be1b69b45"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "t1lldVlvqK68U4bZCPZ0SnSEo7MNdIpIxzOK75RZ2A8"
+    short-id: "3a8aa199886c6ebd"
+- name: "🇸🇬新加坡-新香港中转"
+  type: "vless"
+  server: "199.48.247.93"
+  port: 443
+  uuid: "b9bd0031-09b7-4f25-a60e-18ca4be005b7"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "t1lldVlvqK68U4bZCPZ0SnSEo7MNdIpIxzOK75RZ2A8"
+    short-id: "3a8aa199886c6ebd"
+- name: "VIPPI-Reality-SG"
+  type: "vless"
+  server: "194.233.85.0"
+  port: 8443
+  uuid: "f835b9b2-9b30-4489-96e1-0ba999f2a14e"
+  network: "tcp"
+  tls: true
+  udp: true
+  skip-cert-verify: true
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  servername: "www.apple.com"
+  reality-opts:
+    public-key: "dgMtEGK_mIeyBBXzIlD8iCWqTbnG17QIdk4hY7ENOXo"
+    short-id: "bf8a2c19"
+- name: "🇯🇵 GCP · 东京直连"
+  type: "vless"
+  server: "35.221.88.191"
+  port: 443
+  uuid: "24b67e98-c6b6-42ca-8d41-f1dc46614599"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "pbXrUjjgNnhn6W1GJJyr34KkoQaDGPedh9eu71Gvthc"
+    short-id: "4e2039e0"
+- name: "🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  type: "vless"
+  server: "43.133.65.251"
+  port: 80
+  uuid: "dd8eb530-6d40-4f28-8d4a-d6626f1f22ab"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "O4mj_THmMYCdytbCyLB4fx6OGAzxTAPvqLocJOrtnn0"
+    short-id: "e39f59f4"
+- name: "🇰🇷韩国-shouerlinux直连"
+  type: "vless"
+  server: "43.166.23.132"
+  port: 443
+  uuid: "467fa080-56cc-4acc-98ea-cf7661cd5f54"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "gBWd2EtDTf9xD2mYZF2q4IHt5gl3wVaEJk7OY1T-K14"
+    short-id: "f0106f7dcea96d8e"
+- name: "2核1G-A大阪直连"
+  type: "vless"
+  server: "129.225.213.128"
+  port: 443
+  uuid: "f5a85b5b-adee-48a7-8cd2-6008a366dcdb"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "FwJI4aeocVVsVZqzeIZvkhBHBfCuP8sUh_JIKgYPdSY"
+    short-id: "ed796dcf"
+- name: "🇰🇷韩国-shouer经Linux中转"
+  type: "vless"
+  server: "43.166.23.132"
+  port: 443
+  uuid: "97c95492-178e-477e-82e9-022ce98e7e41"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "gBWd2EtDTf9xD2mYZF2q4IHt5gl3wVaEJk7OY1T-K14"
+    short-id: "f0106f7dcea96d8e"
+- name: "🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  type: "vless"
+  server: "43.200.183.200"
+  port: 22
+  uuid: "dd8eb530-6d40-4f28-8d4a-d6626f1f22ab"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "O4mj_THmMYCdytbCyLB4fx6OGAzxTAPvqLocJOrtnn0"
+    short-id: "e39f59f4"
+- name: "4核24G-日本家宽"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "61e63b03-63e1-4661-92b2-af0a4cd1d0be"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "2核1G-A日本家宽"
+  type: "vless"
+  server: "129.225.213.128"
+  port: 443
+  uuid: "1c104b7e-d3ed-4720-a511-bc32cbc87f52"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "FwJI4aeocVVsVZqzeIZvkhBHBfCuP8sUh_JIKgYPdSY"
+    short-id: "ed796dcf"
+- name: "春川入口-4核24G日本家宽"
+  type: "vless"
+  server: "168.110.113.42"
+  port: 443
+  uuid: "61e63b03-63e1-4661-92b2-af0a4cd1d0be"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "4核24G-CF日本家宽"
+  type: "vless"
+  server: "104.17.179.66"
+  port: 443
+  uuid: "284c74fd-8d9a-442b-a952-e72a800ecd38"
+  udp: true
+  tls: true
+  servername: "cf4.yuanxingwumudi.cv"
+  client-fingerprint: "chrome"
+  network: "ws"
+  ws-opts:
+    path: "/ws-cfed259203ad4558"
+    headers:
+      Host: "cf4.yuanxingwumudi.cv"
+- name: "春川入口-韩国家宽"
+  type: "vless"
+  server: "168.110.113.42"
+  port: 443
+  uuid: "98b28761-5cb5-4f84-8ab9-1bcc11aca45a"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "春川入口-4核24G直连"
+  type: "vless"
+  server: "168.110.113.42"
+  port: 443
+  uuid: "7a1a0616-3209-44dc-8d0f-efe122f0026e"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "🇺🇸美国-搬瓦工-99ai中转"
+  type: "vless"
+  server: "81.69.47.57"
+  port: 8443
+  uuid: "97c388c9-ad67-479e-943b-3ceb89c950d6"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "bk0ctHBRxM_Q3zYLdarhT5NEf6RJMvshmV-s9zktTCE"
+    short-id: "6c9d037648345e6d"
+- name: "🇺🇸美国-搬瓦工直连"
+  type: "vless"
+  server: "176.122.170.154"
+  port: 443
+  uuid: "74566992-11f7-44eb-a316-95cb66b3af97"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "Lhod0Xc9E_BCj56HvvZhUOSL0TdOHWvVDOUe12nfmk4"
+    short-id: "795a713d22653576"
+- name: "2核1G-CF中转"
+  type: "vless"
+  server: "yuanxingwumudi.cv"
+  port: 443
+  uuid: "f5a85b5b-adee-48a7-8cd2-6008a366dcdb"
+  udp: true
+  tls: true
+  servername: "yuanxingwumudi.cv"
+  client-fingerprint: "chrome"
+  network: "ws"
+  ws-opts:
+    path: "/ws-a37d52152d13facf"
+    headers:
+      Host: "yuanxingwumudi.cv"
+- name: "🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+  type: "vless"
+  server: "zhaozhao.cc.cd"
+  port: 443
+  uuid: "9758b744-6868-448b-a122-e642b65de11d"
+  network: "tcp"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  reality-opts:
+    public-key: "tZQ9lRTIG14grAuyrztGONRJdKc0CImM2iuWNicu4X0"
+    short-id: "a5f8c080"
+  client-fingerprint: "chrome"
+- name: "🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+  type: "vless"
+  server: "198.200.58.232"
+  port: 443
+  uuid: "dfb076d5-5720-4871-93bd-6f30bfc537a4"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  reality-opts:
+    public-key: "GpIVuLWd2PWlvQr7mQ0_dewBy8DXegC3HZ4FZkz5mio"
+    short-id: "b924cf81323782ce"
+  client-fingerprint: "chrome"
+- name: "🇺🇸美国-韩国shouer中转"
+  type: "vless"
+  server: "43.166.23.132"
+  port: 443
+  uuid: "c45f9e78-03fc-4e75-b3a1-c4462f85954e"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "gBWd2EtDTf9xD2mYZF2q4IHt5gl3wVaEJk7OY1T-K14"
+    short-id: "f0106f7dcea96d8e"
+- name: "🇩🇪德国-black5直连"
+  type: "vless"
+  server: "5.230.130.247"
+  port: 443
+  uuid: "cc91ef68-55f6-464e-8615-1c0f4338735e"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "cXuGAAPMJ5LvoZCGwBhHrFJ5nS1EbQ5yVAZTD6QsaWo"
+    short-id: "765adc96d8c25e29"
+- name: "🇺🇸美国-韩国shouerlinux中转"
+  type: "vless"
+  server: "43.166.23.132"
+  port: 443
+  uuid: "1c57841f-3597-4d5a-b2e0-d71f0afdba63"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "gBWd2EtDTf9xD2mYZF2q4IHt5gl3wVaEJk7OY1T-K14"
+    short-id: "f0106f7dcea96d8e"
+- name: "🇺🇸美国-香港中转"
+  type: "vless"
+  server: "199.48.247.93"
+  port: 443
+  uuid: "7c27fc55-ed9b-4d79-88a8-6ca6495d286e"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "t1lldVlvqK68U4bZCPZ0SnSEo7MNdIpIxzOK75RZ2A8"
+    short-id: "3a8aa199886c6ebd"
+- name: "VIPPI-Reality-DE"
+  type: "vless"
+  server: "164.68.103.173"
+  port: 8443
+  uuid: "f835b9b2-9b30-4489-96e1-0ba999f2a14e"
+  network: "tcp"
+  tls: true
+  udp: true
+  skip-cert-verify: true
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  servername: "www.apple.com"
+  reality-opts:
+    public-key: "Ccd1s1EFHdRVcArJed92TxJA_OR3YjeZDLhnfnfcagc"
+    short-id: "a1385d65"
+- name: "VIPPI-Reality-US"
+  type: "vless"
+  server: "66.42.93.26"
+  port: 8443
+  uuid: "f835b9b2-9b30-4489-96e1-0ba999f2a14e"
+  network: "tcp"
+  tls: true
+  udp: true
+  skip-cert-verify: true
+  flow: "xtls-rprx-vision"
+  client-fingerprint: "chrome"
+  servername: "www.apple.com"
+  reality-opts:
+    public-key: "i96w6TkVrNqRAqAKEYFH6HfGyvN2eDSLBvmlkKKy91o"
+    short-id: "cd4903cb"
+- name: "悉尼直连"
+  type: "vless"
+  server: "13.238.220.191"
+  port: 8443
+  uuid: "fe9df492-0e63-4b29-afcd-9665f5e9850e"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "m9Z78mRv2QUW919I6SxsnVm3Ovzx80ZRHib1UED8NRo"
+    short-id: "b2f52db5"
+- name: "悉尼-日本家宽"
+  type: "vless"
+  server: "13.238.220.191"
+  port: 8443
+  uuid: "d0ca5e47-e880-4532-b6ce-a1b01ceda11f"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "m9Z78mRv2QUW919I6SxsnVm3Ovzx80ZRHib1UED8NRo"
+    short-id: "b2f52db5"
+- name: "悉尼-韩国家宽"
+  type: "vless"
+  server: "13.238.220.191"
+  port: 8443
+  uuid: "884532fb-34e0-4ae1-b5f3-43ec9e005a13"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "m9Z78mRv2QUW919I6SxsnVm3Ovzx80ZRHib1UED8NRo"
+    short-id: "b2f52db5"
+- name: "4核24G-美国家宽"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "5d970f04-6d35-4369-9df9-756ba44bc8cd"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "🇵🇭菲律宾-23h家宽-搬瓦工直连"
+  type: "vless"
+  server: "176.122.170.154"
+  port: 443
+  uuid: "eddd5623-81e0-44fc-b50c-8b0b2a82ceba"
+  network: "tcp"
+  tls: true
+  udp: false
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "Lhod0Xc9E_BCj56HvvZhUOSL0TdOHWvVDOUe12nfmk4"
+    short-id: "795a713d22653576"
+- name: "家宽isp2-中国台湾--客服vq:345440630"
+  type: "ss"
+  server: "isp2.180222.xyz"
+  port: 11021
+  cipher: "aes-256-gcm"
+  password: "ad0a7ae6-6c79-4fa9-a78b-bc7e50a803d0"
+  udp: true
+- name: "4核24G-印度家宽"
+  type: "vless"
+  server: "129.225.244.243"
+  port: 443
+  uuid: "e6aa9ab4-ad3a-441a-978f-0a3dc7bf2ab9"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "www.yahoo.co.jp"
+  client-fingerprint: "chrome"
+  network: "tcp"
+  reality-opts:
+    public-key: "UjcWAaKKKGOqut9jEzsVPsheeeX4poYavZDZHKgfuXw"
+    short-id: "b9ec18987d1ed756"
+- name: "US/48.47.244.57-搬瓦工-99ai中转"
+  type: "vless"
+  server: "81.69.47.57"
+  port: 8443
+  uuid: "0dbeb1c6-4c1e-4f38-b6e4-bebbf9ede709"
+  network: "tcp"
+  tls: true
+  udp: false
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "bk0ctHBRxM_Q3zYLdarhT5NEf6RJMvshmV-s9zktTCE"
+    short-id: "6c9d037648345e6d"
+- name: "🇵🇭菲律宾-Smart轮换-搬瓦工直连"
+  type: "vless"
+  server: "176.122.170.154"
+  port: 443
+  uuid: "43bf41ad-6c6a-4db6-8459-0734fa4c28be"
+  network: "tcp"
+  tls: true
+  udp: false
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "Lhod0Xc9E_BCj56HvvZhUOSL0TdOHWvVDOUe12nfmk4"
+    short-id: "795a713d22653576"
+- name: "🇵🇭菲律宾-23h家宽-搬瓦工99ai"
+  type: "vless"
+  server: "81.69.47.57"
+  port: 8443
+  uuid: "4cb8784a-c6f5-4b02-acc1-63e42064b323"
+  network: "tcp"
+  tls: true
+  udp: false
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "bk0ctHBRxM_Q3zYLdarhT5NEf6RJMvshmV-s9zktTCE"
+    short-id: "6c9d037648345e6d"
+- name: "🇩🇪德国-black5-99ai中转"
+  type: "vless"
+  server: "81.69.47.57"
+  port: 8443
+  uuid: "e510c17e-e047-444f-b0e2-4e13ec73fab2"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "bk0ctHBRxM_Q3zYLdarhT5NEf6RJMvshmV-s9zktTCE"
+    short-id: "6c9d037648345e6d"
+- name: "⚡ 联通专属 · 新加坡Reality [Vision/9203]"
+  type: "vless"
+  server: "zhaozhao.cc.cd"
+  port: 9203
+  uuid: "53806263-db1f-4409-8b64-8d884766366d"
+  network: "tcp"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "itunes.apple.com"
+  reality-opts:
+    public-key: "4TX4FT1CADskhTb1rxitbo3hn2ZcNaX5XdA3Tt09Qlk"
+    short-id: "a5f8c080"
+  client-fingerprint: "chrome"
+- name: "⚡ 移动专属 · 新加坡Reality [Vision/9001]"
+  type: "vless"
+  server: "zhaozhao.cc.cd"
+  port: 9001
+  uuid: "53806263-db1f-4409-8b64-8d884766366d"
+  network: "tcp"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "itunes.apple.com"
+  reality-opts:
+    public-key: "4TX4FT1CADskhTb1rxitbo3hn2ZcNaX5XdA3Tt09Qlk"
+    short-id: "a5f8c080"
+  client-fingerprint: "chrome"
+- name: "⚡ 电信专属 · 新加坡Reality [Vision/9101]"
+  type: "vless"
+  server: "zhaozhao.cc.cd"
+  port: 9101
+  uuid: "53806263-db1f-4409-8b64-8d884766366d"
+  network: "tcp"
+  udp: true
+  tls: true
+  flow: "xtls-rprx-vision"
+  servername: "itunes.apple.com"
+  reality-opts:
+    public-key: "4TX4FT1CADskhTb1rxitbo3hn2ZcNaX5XdA3Tt09Qlk"
+    short-id: "a5f8c080"
+  client-fingerprint: "chrome"
+- name: "🇸🇬 经典旗舰 · 新加坡专线01 [Trojan/30856]"
+  type: "trojan"
+  server: "zhaozhao.cc.cd"
+  port: 30856
+  password: "UUuFF4NqrS"
+  sni: "zhaozhao.cc.cd"
+  skip-cert-verify: true
+- name: "⚡ 移动专线 · 新加坡BGP02 [Trojan/9004]"
+  type: "trojan"
+  server: "zhaozhao.cc.cd"
+  port: 9004
+  password: "UUuFF4NqrS"
+  sni: "zhaozhao.cc.cd"
+  skip-cert-verify: true
+- name: "🚀 电信专线 · 新加坡骨干03 [Trojan/9104]"
+  type: "trojan"
+  server: "zhaozhao.cc.cd"
+  port: 9104
+  password: "UUuFF4NqrS"
+  sni: "zhaozhao.cc.cd"
+  skip-cert-verify: true
+- name: "🌐 联通专线 · 新加坡高可用04 [VMess-WS]"
+  type: "vmess"
+  server: "zhaozhao.cc.cd"
+  port: 9003
+  uuid: "9758b744-6868-448b-a122-e642b65de11d"
+  alterId: 0
+  cipher: "auto"
+  tls: true
+  skip-cert-verify: true
+  network: "ws"
+  ws-opts:
+    path: "/ws-9003"
+- name: "🎬 极速流媒体 · 新加坡4K专线05 [VMess-WS]"
+  type: "vmess"
+  server: "zhaozhao.cc.cd"
+  port: 9103
+  uuid: "9758b744-6868-448b-a122-e642b65de11d"
+  alterId: 0
+  cipher: "auto"
+  tls: true
+  skip-cert-verify: true
+  network: "ws"
+  ws-opts:
+    path: "/ws-9103"
+- name: "🇺🇸 美国硅谷 · Hysteria2 极速专线"
+  type: "hysteria2"
+  server: "198.200.58.232"
+  port: 443
+  password: "9cdl_EsfSdYrCIAmncgwZGqabYwZdt28lnMxnZB1WwA"
+  up: "30 Mbps"
+  down: "80 Mbps"
+  sni: "zcl-vps"
+  skip-cert-verify: true
+  udp: true
+- name: "⚡ 韩国AWS · 韩国机房中转 [52ms高速]"
+  type: "vless"
+  server: "210.126.238.129"
+  port: 443
+  uuid: "dd8eb530-6d40-4f28-8d4a-d6626f1f22ab"
+  network: "tcp"
+  tls: true
+  udp: true
+  flow: "xtls-rprx-vision"
+  servername: "www.apple.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "O4mj_THmMYCdytbCyLB4fx6OGAzxTAPvqLocJOrtnn0"
+    short-id: "e39f59f4"
+- name: "🇸🇬 UR · 新加坡家宽 StarHub"
+  type: "vless"
+  server: "43.133.65.251"
+  port: 80
+  uuid: "940407bc-b2b0-42ff-8e99-15214d7bc1a8"
+  network: "tcp"
+  tls: true
+  udp: false
+  flow: "xtls-rprx-vision"
+  servername: "www.cloudflare.com"
+  client-fingerprint: "chrome"
+  reality-opts:
+    public-key: "O4mj_THmMYCdytbCyLB4fx6OGAzxTAPvqLocJOrtnn0"
+    short-id: "e39f59f4"
+proxy-groups:
+- name: "🚀 节点选择"
+  type: select
+  proxies:
+  - "♻️ 自动选择"
+  - "DIRECT"
+  - "XG5-香港-专线-客服 #3"
+  - "XG5-香港-专线-客服 #2"
+  - "XG5-香港-专线-客服 #4"
+  - "HG4-专线-高速-客服"
+  - "HG4-专线-高速-客服 #2"
+  - "XG5-香港-专线-客服 #2 #2"
+  - "XG5-香港-专线-客服 #4 #2"
+  - "HG4-专线-高速-客服 #3"
+  - "HG4-专线-高速-客服 #4"
+  - "HG4-专线-高速-客服 #5"
+  - "XG5-香港-专线-客服 #3 #2"
+  - "XG5-香港-专线-客服 #4 #3"
+  - "HG4-专线-高速-客服 #6"
+  - "XG5-香港-专线-客服"
+  - "HG4-专线-高速-客服 #7"
+  - "HG4-专线-高速-客服 #8"
+  - "HG4-专线-高速-客服 #2 #2"
+  - "XG5-香港-专线-客服 #3 #3"
+  - "XG5-香港-专线-客服 #3 #4"
+  - "XG5-香港-专线-客服 #3 #5"
+  - "HG4-专线-高速-客服 #9"
+  - "HG4-专线-高速-客服 #10"
+  - "HG4-专线-高速-客服 #11"
+  - "XG5-香港-专线-客服 #5"
+  - "HG4-专线-高速-客服 #12"
+  - "XG5-香港-专线-客服 #6"
+  - "HG4-专线-高速-客服 #5 #2"
+  - "HG4-专线-高速-客服 #4 #2"
+  - "HG4-专线-高速-客服 #3 #2"
+  - "XG5-香港-专线-客服 #3 #6"
+  - "XG5-香港-专线-客服 #7"
+  - "HG4-专线-高速-客服 #2 #3"
+  - "XG5-香港-专线-客服 #8"
+  - "XG5-香港-专线-客服 #5 #2"
+  - "HG4-专线-高速-客服 #3 #3"
+  - "HG4-专线-高速-客服 #2 #4"
+  - "XG5-香港-专线-客服 #3 #7"
+  - "HG4-专线-高速-客服 #3 #4"
+  - "XG5-香港-专线-客服 #2 #3"
+  - "XG5-香港-专线-客服 #3 #8"
+  - "XG5-香港-专线-客服 #4 #4"
+  - "XG5-香港-专线-客服 #5 #3"
+  - "HG4-专线-高速-客服 #13"
+  - "XG5-香港-专线-客服 #9"
+  - "XG5-香港-专线-客服 #10"
+  - "HG4-专线-高速-客服 #14"
+  - "XG5-香港-专线-客服 #3 #9"
+  - "XG5-香港-专线-客服 #4 #5"
+  - "HG4-专线-高速-客服 #15"
+  - "HG4-专线-高速-客服 #2 #5"
+  - "XG5-香港-专线-客服 #11"
+  - "HG4-专线-高速-客服 #5 #3"
+  - "HG4-专线-高速-客服 #16"
+  - "HG4-专线-高速-客服 #2 #6"
+  - "XG5-香港-专线-客服 #8 #2"
+  - "XG5-香港-专线-客服 #12"
+  - "XG5-香港-专线-客服 #13"
+  - "HG4-专线-高速-客服 #17"
+  - "XG5-香港-专线-客服 #14"
+  - "XG5-香港-专线-客服 #2 #4"
+  - "HG4-专线-高速-客服 #2 #7"
+  - "XG5-香港-专线-客服 #15"
+  - "XG5-香港-专线-客服 #16"
+  - "XG5-香港-专线-客服 #3 #10"
+  - "HG4-专线-高速-客服 #18"
+  - "HG4-专线-高速-客服 #19"
+  - "XG5-香港-专线-客服 #17"
+  - "HG4-专线-高速-客服 #20"
+  - "XG5-香港-专线-客服 #6 #2"
+  - "HG4-专线-高速-客服 #21"
+  - "XG5-香港-专线-客服 #18"
+  - "HG4-专线-高速-客服 #22"
+  - "XG5-香港-专线-客服 #3 #11"
+  - "XG5-香港-专线-客服 #2 #5"
+  - "HG4-专线-高速-客服 #4 #3"
+  - "HG4-专线-高速-客服 #23"
+  - "HG4-专线-高速-客服 #2 #8"
+  - "HG4-专线-高速-客服 #24"
+  - "HG4-专线-高速-客服 #3 #5"
+  - "HG4-专线-高速-客服 #25"
+  - "XG5-香港-专线-客服 #2 #6"
+  - "HG4-专线-高速-客服 #2 #9"
+  - "XG5-香港-专线-客服 #19"
+  - "XG5-香港-专线-客服 #2 #7"
+  - "XG5-香港-专线-客服 #20"
+  - "XG5-香港-专线-客服 #2 #8"
+  - "HG4-专线-高速-客服 #26"
+  - "HG4-专线-高速-客服 #27"
+  - "HG4-专线-高速-客服 #28"
+  - "HG4-专线-高速-客服 #3 #6"
+  - "XG5-香港-专线-客服 #21"
+  - "HG4-专线-高速-客服 #29"
+  - "XG5-香港-专线-客服 #22"
+  - "XG5-香港-专线-客服 #2 #9"
+  - "HG4-专线-高速-客服 #30"
+  - "XG5-香港-专线-客服 #23"
+  - "XG5-香港-专线-客服 #5 #4"
+  - "XG5-香港-专线-客服 #24"
+  - "HG4-专线-高速-客服 #3 #7"
+  - "HG4-专线-高速-客服 #31"
+  - "XG5-香港-专线-客服 #2 #10"
+  - "HG4-专线-高速-客服 #32"
+  - "HG4-专线-高速-客服 #33"
+  - "XG5-香港-专线-客服 #2 #11"
+  - "XG5-香港-专线-客服 #25"
+  - "HG4-专线-高速-客服 #34"
+  - "HG4-专线-高速-客服 #35"
+  - "HG4-专线-高速-客服 #36"
+  - "XG5-香港-专线-客服 #26"
+  - "XG5-香港-专线-客服 #2 #12"
+  - "XG5-香港-专线-客服 #27"
+  - "XG5-香港-专线-客服 #2 #13"
+  - "HG4-专线-高速-客服 #2 #10"
+  - "HG4-专线-高速-客服 #37"
+  - "HG4-专线-高速-客服 #38"
+  - "HG4-专线-高速-客服 #5 #4"
+  - "XG5-香港-专线-客服 #28"
+  - "XG5-香港-专线-客服 #29"
+  - "XG5-香港-专线-客服 #30"
+  - "HG4-专线-高速-客服 #39"
+  - "XG5-香港-专线-客服 #31"
+  - "XG5-香港-专线-客服 #32"
+  - "HG4-专线-高速-客服 #40"
+  - "XG5-香港-专线-客服 #2 #14"
+  - "HG4-专线-高速-客服 #41"
+  - "HG4-专线-高速-客服 #3 #8"
+  - "HG4-专线-高速-客服 #42"
+  - "XG5-香港-专线-客服 #33"
+  - "XG5-香港-专线-客服 #34"
+  - "XG5-香港-专线-客服 #3 #12"
+  - "XG5-香港-专线-客服 #8 #3"
+  - "HG4-专线-高速-客服 #2 #11"
+  - "XG5-香港-专线-客服 #2 #15"
+  - "HG4-专线-高速-客服 #4 #4"
+  - "HG4-专线-高速-客服 #2 #12"
+  - "XG5-香港-专线-客服 #35"
+  - "HG4-专线-高速-客服 #43"
+  - "HG4-专线-高速-客服 #5 #5"
+  - "HG4-专线-高速-客服 #44"
+  - "XG5-香港-专线-客服 #4 #6"
+  - "XG5-香港-专线-客服 #6 #3"
+  - "XG5-香港-专线-客服 #36"
+  - "XG5-香港-专线-客服 #2 #16"
+  - "HG4-专线-高速-客服 #5 #6"
+  - "XG5-香港-专线-客服 #4 #7"
+  - "HG4-专线-高速-客服 #4 #5"
+  - "HG4-专线-高速-客服 #45"
+  - "XG5-香港-专线-客服 #37"
+  - "XG5-香港-专线-客服 #2 #17"
+  - "XG5-香港-专线-客服 #38"
+  - "HG4-专线-高速-客服 #46"
+  - "HG4-专线-高速-客服 #47"
+  - "XG5-香港-专线-客服 #39"
+  - "XG5-香港-专线-客服 #3 #13"
+  - "XG5-香港-专线-客服 #6 #4"
+  - "HG4-专线-高速-客服 #2 #13"
+  - "XG5-香港-专线-客服 #40"
+  - "HG4-专线-高速-客服 #3 #9"
+  - "HG4-专线-高速-客服 #48"
+  - "XG5-香港-专线-客服 #41"
+  - "HG4-专线-高速-客服 #49"
+  - "XG5-香港-专线-客服 #42"
+  - "HG4-专线-高速-客服 #50"
+  - "XG5-香港-专线-客服 #2 #18"
+  - "HG4-专线-高速-客服 #51"
+  - "HG4-专线-高速-客服 #2 #14"
+  - "XG5-香港-专线-客服 #43"
+  - "HG4-专线-高速-客服 #52"
+  - "HG4-专线-高速-客服 #53"
+  - "HG4-专线-高速-客服 #2 #15"
+  - "HG4-专线-高速-客服 #4 #6"
+  - "XG5-香港-专线-客服 #44"
+  - "XG5-香港-专线-客服 #45"
+  - "HG4-专线-高速-客服 #54"
+  - "HG4-专线-高速-客服 #55"
+  - "XG5-香港-专线-客服 #3 #14"
+  - "HG4-专线-高速-客服 #4 #7"
+  - "HG4-专线-高速-客服 #56"
+  - "HG4-专线-高速-客服 #57"
+  - "XG5-香港-专线-客服 #2 #19"
+  - "XG5-香港-专线-客服 #46"
+  - "XG5-香港-专线-客服 #47"
+  - "XG5-香港-专线-客服 #2 #20"
+  - "HG4-专线-高速-客服 #58"
+  - "HG4-专线-高速-客服 #59"
+  - "XG5-香港-专线-客服 #48"
+  - "HG4-专线-高速-客服 #60"
+  - "XG5-香港-专线-客服 #7 #2"
+  - "XG5-香港-专线-客服 #2 #21"
+  - "XG5-香港-专线-客服 #4 #8"
+  - "HG4-专线-高速-客服 #2 #16"
+  - "HG4-专线-高速-客服 #2 #17"
+  - "XG5-香港-专线-客服 #49"
+  - "XG5-香港-专线-客服 #50"
+  - "HG4-专线-高速-客服 #2 #18"
+  - "XG5-香港-专线-客服 #51"
+  - "XG5-香港-专线-客服 #3 #15"
+  - "XG5-香港-专线-客服 #2 #22"
+  - "XG5-香港-专线-客服 #52"
+  - "XG5-香港-专线-客服 #53"
+  - "HG4-专线-高速-客服 #61"
+  - "XG5-香港-专线-客服 #4 #9"
+  - "HG4-专线-高速-客服 #3 #10"
+  - "HG4-专线-高速-客服 #3 #11"
+  - "HG4-专线-高速-客服 #62"
+  - "XG5-香港-专线-客服 #2 #23"
+  - "HG4-专线-高速-客服 #2 #19"
+  - "HG4-专线-高速-客服 #63"
+  - "HG4-专线-高速-客服 #4 #8"
+  - "HG4-专线-高速-客服 #3 #12"
+  - "XG5-香港-专线-客服 #54"
+  - "XG5-香港-专线-客服 #55"
+  - "HG4-专线-高速-客服 #64"
+  - "HG4-专线-高速-客服 #2 #20"
+  - "HG4-专线-高速-客服 #2 #21"
+  - "HG4-专线-高速-客服 #2 #22"
+  - "XG5-香港-专线-客服 #56"
+  - "HG4-专线-高速-客服 #2 #23"
+  - "XG5-香港-专线-客服 #7 #3"
+  - "HG4-专线-高速-客服 #2 #24"
+  - "HG4-专线-高速-客服 #3 #13"
+  - "HG4-专线-高速-客服 #2 #25"
+  - "HG4-专线-高速-客服 #3 #14"
+  - "HG4-专线-高速-客服 #65"
+  - "HG4-专线-高速-客服 #66"
+  - "HG4-专线-高速-客服 #4 #9"
+  - "HG4-专线-高速-客服 #67"
+  - "HG4-专线-高速-客服 #4 #10"
+  - "HG4-专线-高速-客服 #68"
+  - "XG5-香港-专线-客服 #2 #24"
+  - "XG5-香港-专线-客服 #57"
+  - "HG4-专线-高速-客服 #69"
+  - "XG5-香港-专线-客服 #4 #10"
+  - "HG4-专线-高速-客服 #2 #26"
+  - "XG5-香港-专线-客服 #58"
+  - "HG4-专线-高速-客服 #70"
+  - "HG4-专线-高速-客服 #3 #15"
+  - "XG5-香港-专线-客服 #59"
+  - "XG5-香港-专线-客服 #60"
+  - "XG5-香港-专线-客服 #3 #16"
+  - "HG4-专线-高速-客服 #71"
+  - "HG4-专线-高速-客服 #72"
+  - "XG5-香港-专线-客服 #61"
+  - "XG5-香港-专线-客服 #62"
+  - "HG4-专线-高速-客服 #2 #27"
+  - "HG4-专线-高速-客服 #73"
+  - "HG4-专线-高速-客服 #74"
+  - "XG5-香港-专线-客服 #2 #25"
+  - "XG5-香港-专线-客服 #63"
+  - "HG4-专线-高速-客服 #2 #28"
+  - "HG4-专线-高速-客服 #75"
+  - "美国-犹他州-VIP专线-VL-002"
+  - "XG5-香港-专线-客服 #3 #17"
+  - "美国-犹他州-VIP专线-VL-001"
+  - "🇻🇳 专线 | 越南 V3"
+  - "🇵🇭 专线 | 菲律宾 V3"
+  - "🇺🇸US_专线01_260609 #2"
+  - "🇺🇸US_专线03_260609 #2"
+  - "🇺🇸US_专线02_260609 #2"
+  - "🇹🇭 专线 | 泰国 V3"
+  - "XG5-香港-专线-客服 #2 #26"
+  - "🇺🇸US_专线03_260609"
+  - "🇲🇾 专线 | 马来西亚 V3"
+  - "🇺🇸US_美国加速专线 #2"
+  - "🇺🇸US_专线02_260609"
+  - "🇰🇷 专线 | 韩国"
+  - "🇦🇺 专线｜澳大利亚"
+  - "XG5-香港-专线-客服 #64"
+  - "XG5-香港-专线-客服 #65"
+  - "XG5-香港-专线-客服 #2 #27"
+  - "XG5-香港-专线-客服 #2 #28"
+  - "XG5-香港-专线-客服 #66"
+  - "XG5-香港-专线-客服 #67"
+  - "XG5-香港-专线-客服 #2 #29"
+  - "HG4-专线-高速-客服 #2 #29"
+  - "XG5-香港-专线-客服 #3 #18"
+  - "🇮🇱 专线 | 以色列"
+  - "🇮🇳 专线 | 印度"
+  - "🇺🇸US_专线01_260609"
+  - "🇺🇸US_美国加速专线"
+  - "🇧🇷 专线 | 巴西"
+  - "🇳🇱 专线 | 荷兰"
+  - "🇪🇸 专线 | 西班牙"
+  - "🇷🇺 专线 | 俄罗斯"
+  - "🇵🇱 专线 | 波兰"
+  - "🇭🇰香港-ByteVirt直连"
+  - "🇸🇬新加坡-新香港中转"
+  - "VIPPI-Reality-SG"
+  - "🇯🇵 GCP · 东京直连"
+  - "🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  - "🇰🇷韩国-shouerlinux直连"
+  - "2核1G-A大阪直连"
+  - "🇰🇷韩国-shouer经Linux中转"
+  - "🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  - "4核24G-日本家宽"
+  - "2核1G-A日本家宽"
+  - "春川入口-4核24G日本家宽"
+  - "4核24G-CF日本家宽"
+  - "春川入口-韩国家宽"
+  - "春川入口-4核24G直连"
+  - "🇺🇸美国-搬瓦工-99ai中转"
+  - "🇺🇸美国-搬瓦工直连"
+  - "2核1G-CF中转"
+  - "🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+  - "🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+  - "🇺🇸美国-韩国shouer中转"
+  - "🇩🇪德国-black5直连"
+  - "🇺🇸美国-韩国shouerlinux中转"
+  - "🇺🇸美国-香港中转"
+  - "VIPPI-Reality-DE"
+  - "VIPPI-Reality-US"
+  - "悉尼直连"
+  - "悉尼-日本家宽"
+  - "悉尼-韩国家宽"
+  - "4核24G-美国家宽"
+  - "🇵🇭菲律宾-23h家宽-搬瓦工直连"
+  - "家宽isp2-中国台湾--客服vq:345440630"
+  - "4核24G-印度家宽"
+  - "US/48.47.244.57-搬瓦工-99ai中转"
+  - "🇵🇭菲律宾-Smart轮换-搬瓦工直连"
+  - "🇵🇭菲律宾-23h家宽-搬瓦工99ai"
+  - "🇩🇪德国-black5-99ai中转"
+  - "⚡ 联通专属 · 新加坡Reality [Vision/9203]"
+  - "⚡ 移动专属 · 新加坡Reality [Vision/9001]"
+  - "⚡ 电信专属 · 新加坡Reality [Vision/9101]"
+  - "🇸🇬 经典旗舰 · 新加坡专线01 [Trojan/30856]"
+  - "⚡ 移动专线 · 新加坡BGP02 [Trojan/9004]"
+  - "🚀 电信专线 · 新加坡骨干03 [Trojan/9104]"
+  - "🌐 联通专线 · 新加坡高可用04 [VMess-WS]"
+  - "🎬 极速流媒体 · 新加坡4K专线05 [VMess-WS]"
+  - "🇺🇸 美国硅谷 · Hysteria2 极速专线"
+  - "⚡ 韩国AWS · 韩国机房中转 [52ms高速]"
+  - "🇸🇬 UR · 新加坡家宽 StarHub"
+
+- name: "♻️ 自动选择"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "XG5-香港-专线-客服 #3"
+  - "XG5-香港-专线-客服 #2"
+  - "XG5-香港-专线-客服 #4"
+  - "HG4-专线-高速-客服"
+  - "HG4-专线-高速-客服 #2"
+  - "XG5-香港-专线-客服 #2 #2"
+  - "XG5-香港-专线-客服 #4 #2"
+  - "HG4-专线-高速-客服 #3"
+  - "HG4-专线-高速-客服 #4"
+  - "HG4-专线-高速-客服 #5"
+  - "XG5-香港-专线-客服 #3 #2"
+  - "XG5-香港-专线-客服 #4 #3"
+  - "HG4-专线-高速-客服 #6"
+  - "XG5-香港-专线-客服"
+  - "HG4-专线-高速-客服 #7"
+  - "HG4-专线-高速-客服 #8"
+  - "HG4-专线-高速-客服 #2 #2"
+  - "XG5-香港-专线-客服 #3 #3"
+  - "XG5-香港-专线-客服 #3 #4"
+  - "XG5-香港-专线-客服 #3 #5"
+  - "HG4-专线-高速-客服 #9"
+  - "HG4-专线-高速-客服 #10"
+  - "HG4-专线-高速-客服 #11"
+  - "XG5-香港-专线-客服 #5"
+  - "HG4-专线-高速-客服 #12"
+  - "XG5-香港-专线-客服 #6"
+  - "HG4-专线-高速-客服 #5 #2"
+  - "HG4-专线-高速-客服 #4 #2"
+  - "HG4-专线-高速-客服 #3 #2"
+  - "XG5-香港-专线-客服 #3 #6"
+  - "XG5-香港-专线-客服 #7"
+  - "HG4-专线-高速-客服 #2 #3"
+  - "XG5-香港-专线-客服 #8"
+  - "XG5-香港-专线-客服 #5 #2"
+  - "HG4-专线-高速-客服 #3 #3"
+  - "HG4-专线-高速-客服 #2 #4"
+  - "XG5-香港-专线-客服 #3 #7"
+  - "HG4-专线-高速-客服 #3 #4"
+  - "XG5-香港-专线-客服 #2 #3"
+  - "XG5-香港-专线-客服 #3 #8"
+  - "XG5-香港-专线-客服 #4 #4"
+  - "XG5-香港-专线-客服 #5 #3"
+  - "HG4-专线-高速-客服 #13"
+  - "XG5-香港-专线-客服 #9"
+  - "XG5-香港-专线-客服 #10"
+  - "HG4-专线-高速-客服 #14"
+  - "XG5-香港-专线-客服 #3 #9"
+  - "XG5-香港-专线-客服 #4 #5"
+  - "HG4-专线-高速-客服 #15"
+  - "HG4-专线-高速-客服 #2 #5"
+  - "XG5-香港-专线-客服 #11"
+  - "HG4-专线-高速-客服 #5 #3"
+  - "HG4-专线-高速-客服 #16"
+  - "HG4-专线-高速-客服 #2 #6"
+  - "XG5-香港-专线-客服 #8 #2"
+  - "XG5-香港-专线-客服 #12"
+  - "XG5-香港-专线-客服 #13"
+  - "HG4-专线-高速-客服 #17"
+  - "XG5-香港-专线-客服 #14"
+  - "XG5-香港-专线-客服 #2 #4"
+  - "HG4-专线-高速-客服 #2 #7"
+  - "XG5-香港-专线-客服 #15"
+  - "XG5-香港-专线-客服 #16"
+  - "XG5-香港-专线-客服 #3 #10"
+  - "HG4-专线-高速-客服 #18"
+  - "HG4-专线-高速-客服 #19"
+  - "XG5-香港-专线-客服 #17"
+  - "HG4-专线-高速-客服 #20"
+  - "XG5-香港-专线-客服 #6 #2"
+  - "HG4-专线-高速-客服 #21"
+  - "XG5-香港-专线-客服 #18"
+  - "HG4-专线-高速-客服 #22"
+  - "XG5-香港-专线-客服 #3 #11"
+  - "XG5-香港-专线-客服 #2 #5"
+  - "HG4-专线-高速-客服 #4 #3"
+  - "HG4-专线-高速-客服 #23"
+  - "HG4-专线-高速-客服 #2 #8"
+  - "HG4-专线-高速-客服 #24"
+  - "HG4-专线-高速-客服 #3 #5"
+  - "HG4-专线-高速-客服 #25"
+  - "XG5-香港-专线-客服 #2 #6"
+  - "HG4-专线-高速-客服 #2 #9"
+  - "XG5-香港-专线-客服 #19"
+  - "XG5-香港-专线-客服 #2 #7"
+  - "XG5-香港-专线-客服 #20"
+  - "XG5-香港-专线-客服 #2 #8"
+  - "HG4-专线-高速-客服 #26"
+  - "HG4-专线-高速-客服 #27"
+  - "HG4-专线-高速-客服 #28"
+  - "HG4-专线-高速-客服 #3 #6"
+  - "XG5-香港-专线-客服 #21"
+  - "HG4-专线-高速-客服 #29"
+  - "XG5-香港-专线-客服 #22"
+  - "XG5-香港-专线-客服 #2 #9"
+  - "HG4-专线-高速-客服 #30"
+  - "XG5-香港-专线-客服 #23"
+  - "XG5-香港-专线-客服 #5 #4"
+  - "XG5-香港-专线-客服 #24"
+  - "HG4-专线-高速-客服 #3 #7"
+  - "HG4-专线-高速-客服 #31"
+  - "XG5-香港-专线-客服 #2 #10"
+  - "HG4-专线-高速-客服 #32"
+  - "HG4-专线-高速-客服 #33"
+  - "XG5-香港-专线-客服 #2 #11"
+  - "XG5-香港-专线-客服 #25"
+  - "HG4-专线-高速-客服 #34"
+  - "HG4-专线-高速-客服 #35"
+  - "HG4-专线-高速-客服 #36"
+  - "XG5-香港-专线-客服 #26"
+  - "XG5-香港-专线-客服 #2 #12"
+  - "XG5-香港-专线-客服 #27"
+  - "XG5-香港-专线-客服 #2 #13"
+  - "HG4-专线-高速-客服 #2 #10"
+  - "HG4-专线-高速-客服 #37"
+  - "HG4-专线-高速-客服 #38"
+  - "HG4-专线-高速-客服 #5 #4"
+  - "XG5-香港-专线-客服 #28"
+  - "XG5-香港-专线-客服 #29"
+  - "XG5-香港-专线-客服 #30"
+  - "HG4-专线-高速-客服 #39"
+  - "XG5-香港-专线-客服 #31"
+  - "XG5-香港-专线-客服 #32"
+  - "HG4-专线-高速-客服 #40"
+  - "XG5-香港-专线-客服 #2 #14"
+  - "HG4-专线-高速-客服 #41"
+  - "HG4-专线-高速-客服 #3 #8"
+  - "HG4-专线-高速-客服 #42"
+  - "XG5-香港-专线-客服 #33"
+  - "XG5-香港-专线-客服 #34"
+  - "XG5-香港-专线-客服 #3 #12"
+  - "XG5-香港-专线-客服 #8 #3"
+  - "HG4-专线-高速-客服 #2 #11"
+  - "XG5-香港-专线-客服 #2 #15"
+  - "HG4-专线-高速-客服 #4 #4"
+  - "HG4-专线-高速-客服 #2 #12"
+  - "XG5-香港-专线-客服 #35"
+  - "HG4-专线-高速-客服 #43"
+  - "HG4-专线-高速-客服 #5 #5"
+  - "HG4-专线-高速-客服 #44"
+  - "XG5-香港-专线-客服 #4 #6"
+  - "XG5-香港-专线-客服 #6 #3"
+  - "XG5-香港-专线-客服 #36"
+  - "XG5-香港-专线-客服 #2 #16"
+  - "HG4-专线-高速-客服 #5 #6"
+  - "XG5-香港-专线-客服 #4 #7"
+  - "HG4-专线-高速-客服 #4 #5"
+  - "HG4-专线-高速-客服 #45"
+  - "XG5-香港-专线-客服 #37"
+  - "XG5-香港-专线-客服 #2 #17"
+  - "XG5-香港-专线-客服 #38"
+  - "HG4-专线-高速-客服 #46"
+  - "HG4-专线-高速-客服 #47"
+  - "XG5-香港-专线-客服 #39"
+  - "XG5-香港-专线-客服 #3 #13"
+  - "XG5-香港-专线-客服 #6 #4"
+  - "HG4-专线-高速-客服 #2 #13"
+  - "XG5-香港-专线-客服 #40"
+  - "HG4-专线-高速-客服 #3 #9"
+  - "HG4-专线-高速-客服 #48"
+  - "XG5-香港-专线-客服 #41"
+  - "HG4-专线-高速-客服 #49"
+  - "XG5-香港-专线-客服 #42"
+  - "HG4-专线-高速-客服 #50"
+  - "XG5-香港-专线-客服 #2 #18"
+  - "HG4-专线-高速-客服 #51"
+  - "HG4-专线-高速-客服 #2 #14"
+  - "XG5-香港-专线-客服 #43"
+  - "HG4-专线-高速-客服 #52"
+  - "HG4-专线-高速-客服 #53"
+  - "HG4-专线-高速-客服 #2 #15"
+  - "HG4-专线-高速-客服 #4 #6"
+  - "XG5-香港-专线-客服 #44"
+  - "XG5-香港-专线-客服 #45"
+  - "HG4-专线-高速-客服 #54"
+  - "HG4-专线-高速-客服 #55"
+  - "XG5-香港-专线-客服 #3 #14"
+  - "HG4-专线-高速-客服 #4 #7"
+  - "HG4-专线-高速-客服 #56"
+  - "HG4-专线-高速-客服 #57"
+  - "XG5-香港-专线-客服 #2 #19"
+  - "XG5-香港-专线-客服 #46"
+  - "XG5-香港-专线-客服 #47"
+  - "XG5-香港-专线-客服 #2 #20"
+  - "HG4-专线-高速-客服 #58"
+  - "HG4-专线-高速-客服 #59"
+  - "XG5-香港-专线-客服 #48"
+  - "HG4-专线-高速-客服 #60"
+  - "XG5-香港-专线-客服 #7 #2"
+  - "XG5-香港-专线-客服 #2 #21"
+  - "XG5-香港-专线-客服 #4 #8"
+  - "HG4-专线-高速-客服 #2 #16"
+  - "HG4-专线-高速-客服 #2 #17"
+  - "XG5-香港-专线-客服 #49"
+  - "XG5-香港-专线-客服 #50"
+  - "HG4-专线-高速-客服 #2 #18"
+  - "XG5-香港-专线-客服 #51"
+  - "XG5-香港-专线-客服 #3 #15"
+  - "XG5-香港-专线-客服 #2 #22"
+  - "XG5-香港-专线-客服 #52"
+  - "XG5-香港-专线-客服 #53"
+  - "HG4-专线-高速-客服 #61"
+  - "XG5-香港-专线-客服 #4 #9"
+  - "HG4-专线-高速-客服 #3 #10"
+  - "HG4-专线-高速-客服 #3 #11"
+  - "HG4-专线-高速-客服 #62"
+  - "XG5-香港-专线-客服 #2 #23"
+  - "HG4-专线-高速-客服 #2 #19"
+  - "HG4-专线-高速-客服 #63"
+  - "HG4-专线-高速-客服 #4 #8"
+  - "HG4-专线-高速-客服 #3 #12"
+  - "XG5-香港-专线-客服 #54"
+  - "XG5-香港-专线-客服 #55"
+  - "HG4-专线-高速-客服 #64"
+  - "HG4-专线-高速-客服 #2 #20"
+  - "HG4-专线-高速-客服 #2 #21"
+  - "HG4-专线-高速-客服 #2 #22"
+  - "XG5-香港-专线-客服 #56"
+  - "HG4-专线-高速-客服 #2 #23"
+  - "XG5-香港-专线-客服 #7 #3"
+  - "HG4-专线-高速-客服 #2 #24"
+  - "HG4-专线-高速-客服 #3 #13"
+  - "HG4-专线-高速-客服 #2 #25"
+  - "HG4-专线-高速-客服 #3 #14"
+  - "HG4-专线-高速-客服 #65"
+  - "HG4-专线-高速-客服 #66"
+  - "HG4-专线-高速-客服 #4 #9"
+  - "HG4-专线-高速-客服 #67"
+  - "HG4-专线-高速-客服 #4 #10"
+  - "HG4-专线-高速-客服 #68"
+  - "XG5-香港-专线-客服 #2 #24"
+  - "XG5-香港-专线-客服 #57"
+  - "HG4-专线-高速-客服 #69"
+  - "XG5-香港-专线-客服 #4 #10"
+  - "HG4-专线-高速-客服 #2 #26"
+  - "XG5-香港-专线-客服 #58"
+  - "HG4-专线-高速-客服 #70"
+  - "HG4-专线-高速-客服 #3 #15"
+  - "XG5-香港-专线-客服 #59"
+  - "XG5-香港-专线-客服 #60"
+  - "XG5-香港-专线-客服 #3 #16"
+  - "HG4-专线-高速-客服 #71"
+  - "HG4-专线-高速-客服 #72"
+  - "XG5-香港-专线-客服 #61"
+  - "XG5-香港-专线-客服 #62"
+  - "HG4-专线-高速-客服 #2 #27"
+  - "HG4-专线-高速-客服 #73"
+  - "HG4-专线-高速-客服 #74"
+  - "XG5-香港-专线-客服 #2 #25"
+  - "XG5-香港-专线-客服 #63"
+  - "HG4-专线-高速-客服 #2 #28"
+  - "HG4-专线-高速-客服 #75"
+  - "美国-犹他州-VIP专线-VL-002"
+  - "XG5-香港-专线-客服 #3 #17"
+  - "美国-犹他州-VIP专线-VL-001"
+  - "🇻🇳 专线 | 越南 V3"
+  - "🇵🇭 专线 | 菲律宾 V3"
+  - "🇺🇸US_专线01_260609 #2"
+  - "🇺🇸US_专线03_260609 #2"
+  - "🇺🇸US_专线02_260609 #2"
+  - "🇹🇭 专线 | 泰国 V3"
+  - "XG5-香港-专线-客服 #2 #26"
+  - "🇺🇸US_专线03_260609"
+  - "🇲🇾 专线 | 马来西亚 V3"
+  - "🇺🇸US_美国加速专线 #2"
+  - "🇺🇸US_专线02_260609"
+  - "🇰🇷 专线 | 韩国"
+  - "🇦🇺 专线｜澳大利亚"
+  - "XG5-香港-专线-客服 #64"
+  - "XG5-香港-专线-客服 #65"
+  - "XG5-香港-专线-客服 #2 #27"
+  - "XG5-香港-专线-客服 #2 #28"
+  - "XG5-香港-专线-客服 #66"
+  - "XG5-香港-专线-客服 #67"
+  - "XG5-香港-专线-客服 #2 #29"
+  - "HG4-专线-高速-客服 #2 #29"
+  - "XG5-香港-专线-客服 #3 #18"
+  - "🇮🇱 专线 | 以色列"
+  - "🇮🇳 专线 | 印度"
+  - "🇺🇸US_专线01_260609"
+  - "🇺🇸US_美国加速专线"
+  - "🇧🇷 专线 | 巴西"
+  - "🇳🇱 专线 | 荷兰"
+  - "🇪🇸 专线 | 西班牙"
+  - "🇷🇺 专线 | 俄罗斯"
+  - "🇵🇱 专线 | 波兰"
+  - "🇭🇰香港-ByteVirt直连"
+  - "🇸🇬新加坡-新香港中转"
+  - "VIPPI-Reality-SG"
+  - "🇯🇵 GCP · 东京直连"
+  - "🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  - "🇰🇷韩国-shouerlinux直连"
+  - "2核1G-A大阪直连"
+  - "🇰🇷韩国-shouer经Linux中转"
+  - "🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  - "4核24G-日本家宽"
+  - "2核1G-A日本家宽"
+  - "春川入口-4核24G日本家宽"
+  - "4核24G-CF日本家宽"
+  - "春川入口-韩国家宽"
+  - "春川入口-4核24G直连"
+  - "🇺🇸美国-搬瓦工-99ai中转"
+  - "🇺🇸美国-搬瓦工直连"
+  - "2核1G-CF中转"
+  - "🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+  - "🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+  - "🇺🇸美国-韩国shouer中转"
+  - "🇩🇪德国-black5直连"
+  - "🇺🇸美国-韩国shouerlinux中转"
+  - "🇺🇸美国-香港中转"
+  - "VIPPI-Reality-DE"
+  - "VIPPI-Reality-US"
+  - "悉尼直连"
+  - "悉尼-日本家宽"
+  - "悉尼-韩国家宽"
+  - "4核24G-美国家宽"
+  - "🇵🇭菲律宾-23h家宽-搬瓦工直连"
+  - "家宽isp2-中国台湾--客服vq:345440630"
+  - "4核24G-印度家宽"
+  - "US/48.47.244.57-搬瓦工-99ai中转"
+  - "🇵🇭菲律宾-Smart轮换-搬瓦工直连"
+  - "🇵🇭菲律宾-23h家宽-搬瓦工99ai"
+  - "🇩🇪德国-black5-99ai中转"
+  - "⚡ 联通专属 · 新加坡Reality [Vision/9203]"
+  - "⚡ 移动专属 · 新加坡Reality [Vision/9001]"
+  - "⚡ 电信专属 · 新加坡Reality [Vision/9101]"
+  - "🇸🇬 经典旗舰 · 新加坡专线01 [Trojan/30856]"
+  - "⚡ 移动专线 · 新加坡BGP02 [Trojan/9004]"
+  - "🚀 电信专线 · 新加坡骨干03 [Trojan/9104]"
+  - "🌐 联通专线 · 新加坡高可用04 [VMess-WS]"
+  - "🎬 极速流媒体 · 新加坡4K专线05 [VMess-WS]"
+  - "🇺🇸 美国硅谷 · Hysteria2 极速专线"
+  - "⚡ 韩国AWS · 韩国机房中转 [52ms高速]"
+  - "🇸🇬 UR · 新加坡家宽 StarHub"
+
+- name: "🇸🇬 新加坡"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "🇸🇬新加坡-新香港中转"
+  - "VIPPI-Reality-SG"
+  - "⚡ 联通专属 · 新加坡Reality [Vision/9203]"
+  - "⚡ 移动专属 · 新加坡Reality [Vision/9001]"
+  - "⚡ 电信专属 · 新加坡Reality [Vision/9101]"
+  - "🇸🇬 经典旗舰 · 新加坡专线01 [Trojan/30856]"
+  - "⚡ 移动专线 · 新加坡BGP02 [Trojan/9004]"
+  - "🚀 电信专线 · 新加坡骨干03 [Trojan/9104]"
+  - "🌐 联通专线 · 新加坡高可用04 [VMess-WS]"
+  - "🎬 极速流媒体 · 新加坡4K专线05 [VMess-WS]"
+  - "🇸🇬 UR · 新加坡家宽 StarHub"
+
+- name: "🇭🇰 香港"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "XG5-香港-专线-客服 #3"
+  - "XG5-香港-专线-客服 #2"
+  - "XG5-香港-专线-客服 #4"
+  - "XG5-香港-专线-客服 #2 #2"
+  - "XG5-香港-专线-客服 #4 #2"
+  - "XG5-香港-专线-客服 #3 #2"
+  - "XG5-香港-专线-客服 #4 #3"
+  - "XG5-香港-专线-客服"
+  - "XG5-香港-专线-客服 #3 #3"
+  - "XG5-香港-专线-客服 #3 #4"
+  - "XG5-香港-专线-客服 #3 #5"
+  - "XG5-香港-专线-客服 #5"
+  - "XG5-香港-专线-客服 #6"
+  - "XG5-香港-专线-客服 #3 #6"
+  - "XG5-香港-专线-客服 #7"
+  - "XG5-香港-专线-客服 #8"
+  - "XG5-香港-专线-客服 #5 #2"
+  - "XG5-香港-专线-客服 #3 #7"
+  - "XG5-香港-专线-客服 #2 #3"
+  - "XG5-香港-专线-客服 #3 #8"
+  - "XG5-香港-专线-客服 #4 #4"
+  - "XG5-香港-专线-客服 #5 #3"
+  - "XG5-香港-专线-客服 #9"
+  - "XG5-香港-专线-客服 #10"
+  - "XG5-香港-专线-客服 #3 #9"
+  - "XG5-香港-专线-客服 #4 #5"
+  - "XG5-香港-专线-客服 #11"
+  - "XG5-香港-专线-客服 #8 #2"
+  - "XG5-香港-专线-客服 #12"
+  - "XG5-香港-专线-客服 #13"
+  - "XG5-香港-专线-客服 #14"
+  - "XG5-香港-专线-客服 #2 #4"
+  - "XG5-香港-专线-客服 #15"
+  - "XG5-香港-专线-客服 #16"
+  - "XG5-香港-专线-客服 #3 #10"
+  - "XG5-香港-专线-客服 #17"
+  - "XG5-香港-专线-客服 #6 #2"
+  - "XG5-香港-专线-客服 #18"
+  - "XG5-香港-专线-客服 #3 #11"
+  - "XG5-香港-专线-客服 #2 #5"
+  - "XG5-香港-专线-客服 #2 #6"
+  - "XG5-香港-专线-客服 #19"
+  - "XG5-香港-专线-客服 #2 #7"
+  - "XG5-香港-专线-客服 #20"
+  - "XG5-香港-专线-客服 #2 #8"
+  - "XG5-香港-专线-客服 #21"
+  - "XG5-香港-专线-客服 #22"
+  - "XG5-香港-专线-客服 #2 #9"
+  - "XG5-香港-专线-客服 #23"
+  - "XG5-香港-专线-客服 #5 #4"
+  - "XG5-香港-专线-客服 #24"
+  - "XG5-香港-专线-客服 #2 #10"
+  - "XG5-香港-专线-客服 #2 #11"
+  - "XG5-香港-专线-客服 #25"
+  - "XG5-香港-专线-客服 #26"
+  - "XG5-香港-专线-客服 #2 #12"
+  - "XG5-香港-专线-客服 #27"
+  - "XG5-香港-专线-客服 #2 #13"
+  - "XG5-香港-专线-客服 #28"
+  - "XG5-香港-专线-客服 #29"
+  - "XG5-香港-专线-客服 #30"
+  - "XG5-香港-专线-客服 #31"
+  - "XG5-香港-专线-客服 #32"
+  - "XG5-香港-专线-客服 #2 #14"
+  - "XG5-香港-专线-客服 #33"
+  - "XG5-香港-专线-客服 #34"
+  - "XG5-香港-专线-客服 #3 #12"
+  - "XG5-香港-专线-客服 #8 #3"
+  - "XG5-香港-专线-客服 #2 #15"
+  - "XG5-香港-专线-客服 #35"
+  - "XG5-香港-专线-客服 #4 #6"
+  - "XG5-香港-专线-客服 #6 #3"
+  - "XG5-香港-专线-客服 #36"
+  - "XG5-香港-专线-客服 #2 #16"
+  - "XG5-香港-专线-客服 #4 #7"
+  - "XG5-香港-专线-客服 #37"
+  - "XG5-香港-专线-客服 #2 #17"
+  - "XG5-香港-专线-客服 #38"
+  - "XG5-香港-专线-客服 #39"
+  - "XG5-香港-专线-客服 #3 #13"
+  - "XG5-香港-专线-客服 #6 #4"
+  - "XG5-香港-专线-客服 #40"
+  - "XG5-香港-专线-客服 #41"
+  - "XG5-香港-专线-客服 #42"
+  - "XG5-香港-专线-客服 #2 #18"
+  - "XG5-香港-专线-客服 #43"
+  - "XG5-香港-专线-客服 #44"
+  - "XG5-香港-专线-客服 #45"
+  - "XG5-香港-专线-客服 #3 #14"
+  - "XG5-香港-专线-客服 #2 #19"
+  - "XG5-香港-专线-客服 #46"
+  - "XG5-香港-专线-客服 #47"
+  - "XG5-香港-专线-客服 #2 #20"
+  - "XG5-香港-专线-客服 #48"
+  - "XG5-香港-专线-客服 #7 #2"
+  - "XG5-香港-专线-客服 #2 #21"
+  - "XG5-香港-专线-客服 #4 #8"
+  - "XG5-香港-专线-客服 #49"
+  - "XG5-香港-专线-客服 #50"
+  - "XG5-香港-专线-客服 #51"
+  - "XG5-香港-专线-客服 #3 #15"
+  - "XG5-香港-专线-客服 #2 #22"
+  - "XG5-香港-专线-客服 #52"
+  - "XG5-香港-专线-客服 #53"
+  - "XG5-香港-专线-客服 #4 #9"
+  - "XG5-香港-专线-客服 #2 #23"
+  - "XG5-香港-专线-客服 #54"
+  - "XG5-香港-专线-客服 #55"
+  - "XG5-香港-专线-客服 #56"
+  - "XG5-香港-专线-客服 #7 #3"
+  - "XG5-香港-专线-客服 #2 #24"
+  - "XG5-香港-专线-客服 #57"
+  - "XG5-香港-专线-客服 #4 #10"
+  - "XG5-香港-专线-客服 #58"
+  - "XG5-香港-专线-客服 #59"
+  - "XG5-香港-专线-客服 #60"
+  - "XG5-香港-专线-客服 #3 #16"
+  - "XG5-香港-专线-客服 #61"
+  - "XG5-香港-专线-客服 #62"
+  - "XG5-香港-专线-客服 #2 #25"
+  - "XG5-香港-专线-客服 #63"
+  - "XG5-香港-专线-客服 #3 #17"
+  - "XG5-香港-专线-客服 #2 #26"
+  - "XG5-香港-专线-客服 #64"
+  - "XG5-香港-专线-客服 #65"
+  - "XG5-香港-专线-客服 #2 #27"
+  - "XG5-香港-专线-客服 #2 #28"
+  - "XG5-香港-专线-客服 #66"
+  - "XG5-香港-专线-客服 #67"
+  - "XG5-香港-专线-客服 #2 #29"
+  - "XG5-香港-专线-客服 #3 #18"
+  - "🇭🇰香港-ByteVirt直连"
+  - "🇺🇸美国-香港中转"
+
+- name: "🇯🇵 日本"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "🇯🇵 GCP · 东京直连"
+  - "2核1G-A大阪直连"
+  - "4核24G-日本家宽"
+  - "2核1G-A日本家宽"
+  - "春川入口-4核24G日本家宽"
+  - "4核24G-CF日本家宽"
+  - "🇯🇵 日本·极速直连 [VLESS-Reality 443]"
+  - "悉尼-日本家宽"
+
+- name: "🇰🇷 韩国"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "🇰🇷 专线 | 韩国"
+  - "🚀 韩国AWS · 腾讯海缆中转 [31ms极速]"
+  - "🇰🇷韩国-shouerlinux直连"
+  - "🇰🇷韩国-shouer经Linux中转"
+  - "🇰🇷 韩国AWS · 首尔原生直连 [备用]"
+  - "春川入口-韩国家宽"
+  - "🇺🇸美国-韩国shouer中转"
+  - "🇺🇸美国-韩国shouerlinux中转"
+  - "悉尼-韩国家宽"
+  - "⚡ 韩国AWS · 韩国机房中转 [52ms高速]"
+
+- name: "🇺🇸 美国"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "美国-犹他州-VIP专线-VL-002"
+  - "美国-犹他州-VIP专线-VL-001"
+  - "🇺🇸US_专线01_260609 #2"
+  - "🇺🇸US_专线03_260609 #2"
+  - "🇺🇸US_专线02_260609 #2"
+  - "🇺🇸US_专线03_260609"
+  - "🇺🇸US_美国加速专线 #2"
+  - "🇺🇸US_专线02_260609"
+  - "🇺🇸US_专线01_260609"
+  - "🇺🇸US_美国加速专线"
+  - "🇺🇸美国-搬瓦工-99ai中转"
+  - "🇺🇸美国-搬瓦工直连"
+  - "🇺🇸 美国硅谷 · VLESS Reality 抗封锁专线"
+  - "VIPPI-Reality-US"
+  - "4核24G-美国家宽"
+  - "US/48.47.244.57-搬瓦工-99ai中转"
+  - "🇺🇸 美国硅谷 · Hysteria2 极速专线"
+
+- name: "🇹🇼 台湾"
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - "家宽isp2-中国台湾--客服vq:345440630"
+
+rules:
+  - DOMAIN-SUFFIX,cn,DIRECT
+  - DOMAIN-KEYWORD,google,🚀 节点选择
+  - MATCH,🚀 节点选择
