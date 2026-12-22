@@ -43,7 +43,7 @@ FlyV  : https://api-one.fvsupapi.xyz/api/v1/client/subscribe?token=2735a48fe81fd
 
 ## 客户端
 - 能用: Shadowrocket(小火箭) / Loon / Clash Verge Rev / Mihomo Party / Stash / Karing / NekoBox / v2rayN / sing-box / Surge 5
-- 不能用: Quantumult X — 不支持 VLESS
+- 圈X(Quantumult X): v1.5.5+ 起已支持 VLESS/REALITY/XTLS-Vision，见 QX-README.md（Hysteria2/TUIC 仍不支持）
 
 ## 已知坑（本包上游问题，报告给主人）
 1. 原包 clash.yaml 里部分 `short-id` 未加引号（如 `31e3`），mihomo 的 YAML 解析会把它当**科学计数法浮点数** → 报 `invalid REALITY short ID` 直接 fatal。本订阅已全部强制加引号修好。
