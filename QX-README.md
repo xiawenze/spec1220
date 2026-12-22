@@ -47,10 +47,32 @@ server = 223.5.5.5
 - **Hysteria2 / TUIC**：QX 至今不支持（本包已自动跳过这些节点）
 - （SS2022 现在支持了；VLESS/REALITY/XTLS-Vision 1.5.5+ 支持；AnyTLS 1.6.0+ 支持）
 
-## 导入方式
+## 导入方式（三种，挑一种）
 
-1. **整体用**：把 `qx-cnix.conf` 内容覆盖到 圈X → 配置文件 → 当前配置。
-2. **只想要节点**：把 `qx-cnix-servers.txt` 的 `[server_local]` 段贴进现有配置的 `[server_local]`，再在 `[policy]` 里加上分组引用。
+### 方式 A：当「节点订阅」自动更新（推荐）
+在 圈X → 节点 → 添加订阅，或在自己的 conf 里加：
+
+```
+[server_remote]
+https://raw.githubusercontent.com/xiawenze/spec1220/main/qx-cnix-sub.txt, tag=CNIX, update-interval=-1
+```
+
+URL（纯节点行，无段头，QX 的 server_remote 资源格式）：
+- CNIX 201 活节点：`https://raw.githubusercontent.com/xiawenze/spec1220/main/qx-cnix-sub.txt`
+- 长到期 361 活节点：`https://raw.githubusercontent.com/xiawenze/spec1220/main/qx-longexp-sub.txt`
+
+### 方式 B：当「远程配置文件」整份托管
+圈X → 配置文件 → 远程配置，填：
+- `https://raw.githubusercontent.com/xiawenze/spec1220/main/qx-cnix.conf`
+- `https://raw.githubusercontent.com/xiawenze/spec1220/main/qx-longexp.conf`
+
+### 方式 C：手动贴
+把 `qx-cnix-servers.txt` 的 `[server_local]` 段贴进现有配置的 `[server_local]`，再在 `[policy]` 里加上分组引用。
+
+> 国内手机拉 raw.githubusercontent.com 若卡，用镜像前缀替换：
+> `https://ghproxy.net/https://raw.githubusercontent.com/xiawenze/spec1220/main/qx-cnix-sub.txt`
+> 或 `https://cdn.jsdelivr.net/gh/xiawenze/spec1220@main/qx-cnix-sub.txt`
+
 3. 导入前**先关掉手机上的 VPN/代理**，否则拉订阅/连通性检测会走它自己。
 
 生成 2026-12-22 · 节点为 mihomo v1.19.2 真测存活者
