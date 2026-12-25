@@ -1,0 +1,5 @@
+把下面这个地址的原始响应存到 /home/hatch/workspace/logs/audit.json（只存文件，不要打印内容）：
+
+http://47.105.120.2:8100/api/emails?email=kenneth290@gmail123.fit
+
+回报只要一行：已写 N 字节。
